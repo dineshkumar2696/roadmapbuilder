@@ -1,0 +1,21 @@
+<%- include('partials/header', { title: 'Home' }) %>
+
+<div class="row justify-content-center mt-5">
+  <div class="col-md-4 mb-3">
+    <div class="card p-4 text-center">
+      <h4>User Login</h4>
+      <p class="muted">Login as a user to view roadmaps</p>
+      <a href="/login" class="btn btn-primary mt-2">Login</a>
+    </div>
+  </div>
+
+  <div class="col-md-4 mb-3">
+    <div class="card p-4 text-center">
+      <h4>Admin Login</h4>
+      <p class="muted">Login as admin to create and edit roadmaps</p>
+      <a href="/login" class="btn btn-accent mt-2">Login</a>
+    </div>
+  </div>
+</div>
+
+<%- include('partials/footer') %>

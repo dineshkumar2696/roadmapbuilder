@@ -1,0 +1,58 @@
+<%- include('partials/header', { title: roadmap ? 'Edit Roadmap' : 'Create Roadmap' }) %>
+
+<div class="my-4">
+  <h3><%= roadmap ? 'Edit Roadmap' : 'Create New Roadmap' %></h3>
+
+  <form method="POST" action="/admin/roadmap/save">
+    <% if (roadmap) { %>
+      <input type="hidden" name="id" value="<%= roadmap.id %>">
+    <% } %>
+
+    <div class="mb-3">
+      <label class="form-label">Title</label>
+      <input name="title" class="form-control" value="<%= roadmap ? roadmap.title : '' %>" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Description</label>
+      <textarea name="description" class="form-control" rows="3" required><%= roadmap ? roadmap.description : '' %></textarea>
+    </div>
+
+    <h5>Steps</h5>
+    <div id="steps-container">
+      <% if (roadmap && roadmap.steps && roadmap.steps.length > 0) { %>
+        <% roadmap.steps.forEach((s) => { %>
+          <div class="step mb-3">
+            <input type="text" name="stepTitles" class="form-control mb-1" value="<%= s.title %>" placeholder="Step title" required>
+            <textarea name="stepContents" class="form-control" placeholder="Step content" required><%= s.content %></textarea>
+          </div>
+        <% }) %>
+      <% } else { %>
+        <div class="step mb-3">
+          <input type="text" name="stepTitles" class="form-control mb-1" placeholder="Step title" required>
+          <textarea name="stepContents" class="form-control" placeholder="Step content" required></textarea>
+        </div>
+      <% } %>
+    </div>
+
+    <button type="button" class="btn btn-info mb-2" onclick="addStep()">+ Add Step</button>
+    <br>
+    <button type="submit" class="btn btn-success">Save</button>
+    <a href="/admin" class="btn btn-secondary">Cancel</a>
+  </form>
+</div>
+
+<script>
+function addStep() {
+  const cont = document.getElementById('steps-container');
+  const div = document.createElement('div');
+  div.className = 'step mb-3';
+  div.innerHTML = `
+    <input type="text" name="stepTitles" class="form-control mb-1" placeholder="Step title" required>
+    <textarea name="stepContents" class="form-control" placeholder="Step content" required></textarea>
+  `;
+  cont.appendChild(div);
+}
+</script>
+
+<%- include('partials/footer') %>

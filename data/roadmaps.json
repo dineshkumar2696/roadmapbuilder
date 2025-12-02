@@ -1,0 +1,4250 @@
+{
+  "roadmaps": [
+    {
+      "id": 1,
+      "title": "Personal Portfolio Website",
+      "description": "Learn how to build a complete personal portfolio website from scratch, including your bio, projects, and contact information.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Project Folder",
+          "content": "Create a folder named 'portfolio' and initialize an index.html file inside it."
+        },
+        {
+          "id": 2,
+          "title": "Basic HTML Structure",
+          "content": "Add HTML boilerplate with DOCTYPE, html, head, and body tags."
+        },
+        {
+          "id": 3,
+          "title": "Header & Navigation",
+          "content": "Create a header section with your name and navigation links to Home, Projects, About, Contact."
+        },
+        {
+          "id": 4,
+          "title": "About Section",
+          "content": "Add a section to describe yourself, your skills, and experience."
+        },
+        {
+          "id": 5,
+          "title": "Projects Section",
+          "content": "Showcase your projects with images, descriptions, and links."
+        },
+        {
+          "id": 6,
+          "title": "Contact Form",
+          "content": "Add a form with Name, Email, Message fields and a submit button."
+        },
+        {
+          "id": 7,
+          "title": "Styling with CSS",
+          "content": "Add a style.css file and style your website with colors, fonts, and layouts."
+        },
+        {
+          "id": 8,
+          "title": "Responsive Design",
+          "content": "Use media queries to make your portfolio responsive on mobile devices."
+        },
+        {
+          "id": 9,
+          "title": "Deploy Website",
+          "content": "Upload your website to GitHub Pages or Netlify for hosting."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Resume/CV Website",
+      "description": "Create a clean and professional online resume website showcasing your skills, education, and experience.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Project Setup",
+          "content": "Create a folder named 'resume' and add index.html and style.css."
+        },
+        {
+          "id": 2,
+          "title": "HTML Structure",
+          "content": "Add sections for Header, Education, Experience, Skills, and Contact."
+        },
+        {
+          "id": 3,
+          "title": "Header Section",
+          "content": "Include your name, profession, and a profile picture."
+        },
+        {
+          "id": 4,
+          "title": "Education Section",
+          "content": "List your education history with school, degree, and years."
+        },
+        {
+          "id": 5,
+          "title": "Experience Section",
+          "content": "Add work experience details with company name, role, and duration."
+        },
+        {
+          "id": 6,
+          "title": "Skills Section",
+          "content": "List your technical and soft skills, optionally with progress bars."
+        },
+        {
+          "id": 7,
+          "title": "Contact Section",
+          "content": "Include email, phone, and social links."
+        },
+        {
+          "id": 8,
+          "title": "CSS Styling",
+          "content": "Style the resume website with colors, typography, and spacing."
+        },
+        {
+          "id": 9,
+          "title": "Responsive Design",
+          "content": "Make your resume look good on mobile and tablet screens."
+        },
+        {
+          "id": 10,
+          "title": "Deploy Online",
+          "content": "Host your resume on GitHub Pages or Netlify."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Simple Blog Page",
+      "description": "Learn how to create a simple blog page to display posts with titles, content, and images.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Project",
+          "content": "Create a folder named 'blog' with index.html and style.css files."
+        },
+        {
+          "id": 2,
+          "title": "HTML Structure",
+          "content": "Add a header, main content area, and footer in index.html."
+        },
+        {
+          "id": 3,
+          "title": "Add Blog Posts",
+          "content": "Use article tags for each blog post with a title, image, and paragraph content."
+        },
+        {
+          "id": 4,
+          "title": "Navigation Menu",
+          "content": "Add navigation links to Home, About, and Contact pages."
+        },
+        {
+          "id": 5,
+          "title": "Style Blog Page",
+          "content": "Use CSS to format blog posts, spacing, and typography."
+        },
+        {
+          "id": 6,
+          "title": "Responsive Layout",
+          "content": "Make blog posts stack vertically on smaller screens."
+        },
+        {
+          "id": 7,
+          "title": "Add Sidebar",
+          "content": "Optional: Add a sidebar for recent posts or categories."
+        },
+        {
+          "id": 8,
+          "title": "Deploy Blog",
+          "content": "Host your blog online using GitHub Pages or Netlify."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Restaurant Menu Page",
+      "description": "Create a restaurant menu webpage showcasing dishes with categories, prices, and images.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Project",
+          "content": "Create a folder named 'restaurant-menu' with index.html and style.css."
+        },
+        {
+          "id": 2,
+          "title": "Header Section",
+          "content": "Add restaurant name and logo at the top."
+        },
+        {
+          "id": 3,
+          "title": "Menu Categories",
+          "content": "Create sections for Appetizers, Main Course, Desserts, and Drinks."
+        },
+        {
+          "id": 4,
+          "title": "Add Menu Items",
+          "content": "List dishes with names, short descriptions, and prices."
+        },
+        {
+          "id": 5,
+          "title": "Add Images",
+          "content": "Optionally, add images for each dish."
+        },
+        {
+          "id": 6,
+          "title": "Style Menu Page",
+          "content": "Use CSS to format sections, text, and images neatly."
+        },
+        {
+          "id": 7,
+          "title": "Responsive Design",
+          "content": "Ensure menu looks good on mobile and tablet devices."
+        },
+        {
+          "id": 8,
+          "title": "Deploy Page",
+          "content": "Host the menu page online for customers to view."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Online Photo Gallery",
+      "description": "Build a photo gallery website to showcase images in a grid layout with lightbox feature.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Project",
+          "content": "Create a folder named 'photo-gallery' with index.html and style.css."
+        },
+        {
+          "id": 2,
+          "title": "HTML Structure",
+          "content": "Add a header, gallery section, and footer."
+        },
+        {
+          "id": 3,
+          "title": "Add Images",
+          "content": "Insert images using img tags inside gallery section."
+        },
+        {
+          "id": 4,
+          "title": "Gallery Grid",
+          "content": "Use CSS Grid or Flexbox to arrange images neatly."
+        },
+        {
+          "id": 5,
+          "title": "Add Lightbox",
+          "content": "Use JavaScript or a library to enlarge image on click."
+        },
+        {
+          "id": 6,
+          "title": "Navigation & Footer",
+          "content": "Add navigation links and footer information."
+        },
+        {
+          "id": 7,
+          "title": "Responsive Design",
+          "content": "Ensure gallery adjusts to mobile screens."
+        },
+        {
+          "id": 8,
+          "title": "Deploy Gallery",
+          "content": "Host your photo gallery online."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Travel Destination Page",
+      "description": "Create a webpage highlighting popular travel destinations with images and descriptions.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Project",
+          "content": "Create a folder 'travel-page' with index.html and style.css."
+        },
+        {
+          "id": 2,
+          "title": "Header & Hero Section",
+          "content": "Add a header and a hero image showcasing travel destinations."
+        },
+        {
+          "id": 3,
+          "title": "Add Destination Sections",
+          "content": "Include multiple sections for each destination with images and text."
+        },
+        {
+          "id": 4,
+          "title": "Navigation Menu",
+          "content": "Add links to different destinations or categories."
+        },
+        {
+          "id": 5,
+          "title": "Style Page",
+          "content": "Use CSS for layout, spacing, and typography."
+        },
+        {
+          "id": 6,
+          "title": "Responsive Design",
+          "content": "Make page mobile-friendly with flexible layout."
+        },
+        {
+          "id": 7,
+          "title": "Add Footer",
+          "content": "Include contact info, social links, or map."
+        },
+        {
+          "id": 8,
+          "title": "Deploy Page",
+          "content": "Host your travel page online for visitors."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "College Club Page",
+      "description": "Build a webpage for a college club to display activities, members, and upcoming events.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Project Setup",
+          "content": "Create folder 'college-club' with index.html and style.css."
+        },
+        {
+          "id": 2,
+          "title": "Header Section",
+          "content": "Add club name, logo, and navigation links."
+        },
+        {
+          "id": 3,
+          "title": "About Club Section",
+          "content": "Write a description about the club and its purpose."
+        },
+        {
+          "id": 4,
+          "title": "Members Section",
+          "content": "List members with their photos and roles."
+        },
+        {
+          "id": 5,
+          "title": "Events Section",
+          "content": "Show upcoming events with date, time, and description."
+        },
+        {
+          "id": 6,
+          "title": "Contact Section",
+          "content": "Add a form or email link to contact the club."
+        },
+        {
+          "id": 7,
+          "title": "CSS Styling",
+          "content": "Use colors, fonts, and layout for a professional look."
+        },
+        {
+          "id": 8,
+          "title": "Responsive Design",
+          "content": "Ensure it looks good on all devices."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Event Invitation Page",
+      "description": "Create a webpage for an event invitation including details, RSVP, and images.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Project",
+          "content": "Create folder 'event-invite' with index.html and style.css."
+        },
+        {
+          "id": 2,
+          "title": "Header & Event Title",
+          "content": "Add header with event name and date."
+        },
+        {
+          "id": 3,
+          "title": "Event Details",
+          "content": "Include description, venue, and time."
+        },
+        {
+          "id": 4,
+          "title": "Add RSVP Form",
+          "content": "Create form with Name, Email, and message fields."
+        },
+        {
+          "id": 5,
+          "title": "Add Images",
+          "content": "Include relevant images for the event."
+        },
+        {
+          "id": 6,
+          "title": "CSS Styling",
+          "content": "Style layout, fonts, colors, and buttons."
+        },
+        {
+          "id": 7,
+          "title": "Responsive Design",
+          "content": "Ensure page looks good on mobile devices."
+        },
+        {
+          "id": 8,
+          "title": "Deploy Invitation",
+          "content": "Host the invitation page online."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Book Store Catalog",
+      "description": "Build a catalog webpage for books with images, titles, authors, and prices.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Project Setup",
+          "content": "Create folder 'bookstore' with index.html and style.css."
+        },
+        {
+          "id": 2,
+          "title": "Header Section",
+          "content": "Add store name and navigation links."
+        },
+        {
+          "id": 3,
+          "title": "Book Listings",
+          "content": "Display books with images, titles, author names, and prices."
+        },
+        {
+          "id": 4,
+          "title": "Category Filter",
+          "content": "Optionally add filters by genre or category."
+        },
+        {
+          "id": 5,
+          "title": "CSS Styling",
+          "content": "Style catalog layout with grid or flexbox."
+        },
+        {
+          "id": 6,
+          "title": "Responsive Design",
+          "content": "Make the catalog viewable on mobile screens."
+        },
+        {
+          "id": 7,
+          "title": "Footer Section",
+          "content": "Add contact info, social links, or store address."
+        },
+        {
+          "id": 8,
+          "title": "Deploy Page",
+          "content": "Host catalog online for visitors."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Music Album Landing Page",
+      "description": "Create a landing page to showcase a music album with tracks, images, and descriptions.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Project Setup",
+          "content": "Create folder 'music-album' with index.html and style.css."
+        },
+        {
+          "id": 2,
+          "title": "Header Section",
+          "content": "Add album title, artist name, and navigation."
+        },
+        {
+          "id": 3,
+          "title": "Album Cover",
+          "content": "Display album cover image prominently."
+        },
+        {
+          "id": 4,
+          "title": "Track List",
+          "content": "List all tracks with titles and duration."
+        },
+        {
+          "id": 5,
+          "title": "Description Section",
+          "content": "Add a short description or story behind the album."
+        },
+        {
+          "id": 6,
+          "title": "Audio Player",
+          "content": "Optionally embed an audio player for sample tracks."
+        },
+        {
+          "id": 7,
+          "title": "CSS Styling",
+          "content": "Style layout, fonts, colors, and hover effects."
+        },
+        {
+          "id": 8,
+          "title": "Responsive Design",
+          "content": "Make the page mobile-friendly."
+        },
+        {
+          "id": 9,
+          "title": "Deploy Landing Page",
+          "content": "Host online to share the album."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Simple To-Do List App",
+      "description": "Build a basic to-do list web app where users can add, mark complete, and delete tasks.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Project",
+          "content": "Create folder 'todo-app' with index.html, style.css, and main.js."
+        },
+        {
+          "id": 2,
+          "title": "HTML Structure",
+          "content": "Add input field, Add Task button, and unordered list to display tasks."
+        },
+        {
+          "id": 3,
+          "title": "Add Task Functionality",
+          "content": "Use JavaScript to capture input and append tasks to the list."
+        },
+        {
+          "id": 4,
+          "title": "Mark Complete",
+          "content": "Allow users to mark tasks as completed by clicking them."
+        },
+        {
+          "id": 5,
+          "title": "Delete Task",
+          "content": "Add a delete button next to each task to remove it from the list."
+        },
+        {
+          "id": 6,
+          "title": "Style App",
+          "content": "Use CSS to style the input, buttons, and task list."
+        },
+        {
+          "id": 7,
+          "title": "Local Storage",
+          "content": "Optional: Save tasks in local storage so they persist on reload."
+        },
+        {
+          "id": 8,
+          "title": "Responsive Design",
+          "content": "Ensure the app works well on mobile and desktop screens."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Weather Info Page (API optional)",
+      "description": "Create a webpage to display current weather information using API or static data.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Project",
+          "content": "Create folder 'weather-page' with index.html, style.css, and main.js."
+        },
+        {
+          "id": 2,
+          "title": "HTML Layout",
+          "content": "Add input for city name, search button, and weather display section."
+        },
+        {
+          "id": 3,
+          "title": "Fetch Weather Data",
+          "content": "Use JS fetch API to get weather info from OpenWeatherMap or similar API."
+        },
+        {
+          "id": 4,
+          "title": "Display Weather",
+          "content": "Show temperature, conditions, humidity, and icons on the page."
+        },
+        {
+          "id": 5,
+          "title": "Error Handling",
+          "content": "Show a message if city is not found or API fails."
+        },
+        {
+          "id": 6,
+          "title": "Style Page",
+          "content": "Use CSS for colors, layout, and typography."
+        },
+        {
+          "id": 7,
+          "title": "Responsive Design",
+          "content": "Make page mobile-friendly with flexible layout."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Digital Clock Page",
+      "description": "Create a webpage that displays a real-time digital clock using JavaScript.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Project",
+          "content": "Create folder 'digital-clock' with index.html, style.css, and main.js."
+        },
+        {
+          "id": 2,
+          "title": "HTML Structure",
+          "content": "Add a container to display hours, minutes, and seconds."
+        },
+        {
+          "id": 3,
+          "title": "JavaScript Clock",
+          "content": "Use JS setInterval() to update the clock every second."
+        },
+        {
+          "id": 4,
+          "title": "Format Time",
+          "content": "Ensure hours, minutes, and seconds are displayed with leading zeros."
+        },
+        {
+          "id": 5,
+          "title": "Style Clock",
+          "content": "Use CSS to style font, color, and alignment."
+        },
+        {
+          "id": 6,
+          "title": "Responsive Design",
+          "content": "Ensure clock displays nicely on all screen sizes."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Calculator Website",
+      "description": "Build a basic calculator web app to perform arithmetic operations.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Project",
+          "content": "Create folder 'calculator' with index.html, style.css, and main.js."
+        },
+        {
+          "id": 2,
+          "title": "HTML Layout",
+          "content": "Add input/display area and buttons for digits and operations."
+        },
+        {
+          "id": 3,
+          "title": "Button Functionality",
+          "content": "Use JS to handle number and operator button clicks."
+        },
+        {
+          "id": 4,
+          "title": "Perform Calculations",
+          "content": "Use JS eval() or function to compute results when '=' is clicked."
+        },
+        {
+          "id": 5,
+          "title": "Clear Function",
+          "content": "Add a button to clear the display."
+        },
+        {
+          "id": 6,
+          "title": "Style Calculator",
+          "content": "Use CSS to make buttons and display visually appealing."
+        },
+        {
+          "id": 7,
+          "title": "Responsive Design",
+          "content": "Ensure calculator works on mobile and desktop screens."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Quiz Website (Simple JS quiz)",
+      "description": "Create a simple quiz website that displays questions, options, and shows score.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Project",
+          "content": "Create folder 'quiz-site' with index.html, style.css, and main.js."
+        },
+        {
+          "id": 2,
+          "title": "HTML Structure",
+          "content": "Add container for questions, options, and submit button."
+        },
+        {
+          "id": 3,
+          "title": "Create Quiz Questions",
+          "content": "Define questions, options, and correct answers in JS array."
+        },
+        {
+          "id": 4,
+          "title": "Display Questions",
+          "content": "Show one question at a time with options to select."
+        },
+        {
+          "id": 5,
+          "title": "Check Answer",
+          "content": "Compare selected option with correct answer and update score."
+        },
+        {
+          "id": 6,
+          "title": "Show Final Score",
+          "content": "Display total score after quiz ends."
+        },
+        {
+          "id": 7,
+          "title": "Style Quiz",
+          "content": "Use CSS for layout, buttons, and hover effects."
+        },
+        {
+          "id": 8,
+          "title": "Responsive Design",
+          "content": "Make quiz playable on mobile and desktop devices."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Movie Info Page",
+      "description": "Build a webpage to display information about movies including title, synopsis, and ratings.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Project",
+          "content": "Create folder 'movie-info' with index.html and style.css."
+        },
+        {
+          "id": 2,
+          "title": "Header Section",
+          "content": "Add website name and navigation links."
+        },
+        {
+          "id": 3,
+          "title": "Add Movie Details",
+          "content": "Include movie title, poster image, synopsis, release date, and rating."
+        },
+        {
+          "id": 4,
+          "title": "CSS Styling",
+          "content": "Style layout, font, and colors for readability."
+        },
+        {
+          "id": 5,
+          "title": "Optional API Integration",
+          "content": "Fetch movie info from an API like OMDb for dynamic content."
+        },
+        {
+          "id": 6,
+          "title": "Responsive Design",
+          "content": "Ensure page looks good on all screen sizes."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Product Landing Page",
+      "description": "Create a landing page to showcase a product with features, images, and CTA buttons.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Project",
+          "content": "Create folder 'product-landing' with index.html and style.css."
+        },
+        {
+          "id": 2,
+          "title": "Header & Hero Section",
+          "content": "Add product name, tagline, and a call-to-action button."
+        },
+        {
+          "id": 3,
+          "title": "Features Section",
+          "content": "List product features with icons or images."
+        },
+        {
+          "id": 4,
+          "title": "Images & Gallery",
+          "content": "Show product images or screenshots."
+        },
+        {
+          "id": 5,
+          "title": "CTA Section",
+          "content": "Add 'Buy Now' or 'Sign Up' buttons."
+        },
+        {
+          "id": 6,
+          "title": "CSS Styling",
+          "content": "Style layout, typography, and color scheme."
+        },
+        {
+          "id": 7,
+          "title": "Responsive Design",
+          "content": "Ensure landing page works on mobile and desktop devices."
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "title": "Local News Page",
+      "description": "Build a local news webpage to display articles, headlines, and summaries.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Project",
+          "content": "Create folder 'local-news' with index.html and style.css."
+        },
+        {
+          "id": 2,
+          "title": "Header & Navigation",
+          "content": "Add site name and navigation menu."
+        },
+        {
+          "id": 3,
+          "title": "News Articles",
+          "content": "Add multiple news articles with headline, summary, and image."
+        },
+        {
+          "id": 4,
+          "title": "Category Filter",
+          "content": "Optional: Add filters by category or tags."
+        },
+        {
+          "id": 5,
+          "title": "CSS Styling",
+          "content": "Style layout, fonts, and spacing for readability."
+        },
+        {
+          "id": 6,
+          "title": "Responsive Design",
+          "content": "Ensure news page works on mobile and tablet devices."
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "title": "Simple Survey Form",
+      "description": "Create a survey form webpage to collect user responses on various topics.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Project",
+          "content": "Create folder 'survey-form' with index.html and style.css."
+        },
+        {
+          "id": 2,
+          "title": "Form Structure",
+          "content": "Add form fields like Name, Email, and survey questions with options."
+        },
+        {
+          "id": 3,
+          "title": "Add Submit Button",
+          "content": "Include a button to submit the form."
+        },
+        {
+          "id": 4,
+          "title": "Form Validation",
+          "content": "Optional: Use JS to validate required fields."
+        },
+        {
+          "id": 5,
+          "title": "CSS Styling",
+          "content": "Style form fields, buttons, and labels."
+        },
+        {
+          "id": 6,
+          "title": "Responsive Design",
+          "content": "Ensure form looks good on all screen sizes."
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "title": "Recipe Page",
+      "description": "Build a recipe webpage displaying recipes with ingredients, steps, and images.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Project",
+          "content": "Create folder 'recipe-page' with index.html and style.css."
+        },
+        {
+          "id": 2,
+          "title": "Header Section",
+          "content": "Add website name and navigation menu."
+        },
+        {
+          "id": 3,
+          "title": "Recipe Cards",
+          "content": "Display recipes with image, title, and short description."
+        },
+        {
+          "id": 4,
+          "title": "Ingredients & Steps",
+          "content": "List ingredients and preparation steps for each recipe."
+        },
+        {
+          "id": 5,
+          "title": "CSS Styling",
+          "content": "Style layout, cards, and typography."
+        },
+        {
+          "id": 6,
+          "title": "Responsive Design",
+          "content": "Ensure recipes display nicely on mobile devices."
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "title": "Photography Portfolio",
+      "description": "Create a photography portfolio website showcasing your photos in galleries with descriptions.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Project",
+          "content": "Create folder 'photography-portfolio' with index.html and style.css."
+        },
+        {
+          "id": 2,
+          "title": "Header & Navigation",
+          "content": "Add your name/logo and links to Home, Portfolio, About, Contact."
+        },
+        {
+          "id": 3,
+          "title": "Portfolio Gallery",
+          "content": "Display photos using grid or flex layout with lightbox effect."
+        },
+        {
+          "id": 4,
+          "title": "Photo Descriptions",
+          "content": "Add captions or short descriptions for each photo."
+        },
+        {
+          "id": 5,
+          "title": "About Section",
+          "content": "Introduce yourself and your photography background."
+        },
+        {
+          "id": 6,
+          "title": "Contact Section",
+          "content": "Include a contact form or email link for inquiries."
+        },
+        {
+          "id": 7,
+          "title": "CSS Styling",
+          "content": "Style the gallery, header, and sections for a professional look."
+        },
+        {
+          "id": 8,
+          "title": "Responsive Design",
+          "content": "Ensure gallery and sections work on all devices."
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "title": "Art Gallery Page",
+      "description": "Build an art gallery webpage to showcase artworks with images, titles, and artist info.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Project",
+          "content": "Create folder 'art-gallery' with index.html and style.css."
+        },
+        {
+          "id": 2,
+          "title": "Header & Navigation",
+          "content": "Add gallery name and navigation links."
+        },
+        {
+          "id": 3,
+          "title": "Artwork Display",
+          "content": "Show artwork images with title and artist name."
+        },
+        {
+          "id": 4,
+          "title": "Artwork Details",
+          "content": "Optional: Add description or story behind each artwork."
+        },
+        {
+          "id": 5,
+          "title": "CSS Styling",
+          "content": "Style the layout, image cards, and typography."
+        },
+        {
+          "id": 6,
+          "title": "Responsive Design",
+          "content": "Make sure gallery adapts to mobile and tablet devices."
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "title": "CV & Contact Form Page",
+      "description": "Create a webpage to display your CV and allow visitors to contact you via a form.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Project",
+          "content": "Create folder 'cv-contact' with index.html and style.css."
+        },
+        {
+          "id": 2,
+          "title": "CV Section",
+          "content": "Display your personal info, education, skills, and experience."
+        },
+        {
+          "id": 3,
+          "title": "Contact Form",
+          "content": "Include Name, Email, Message fields, and Submit button."
+        },
+        {
+          "id": 4,
+          "title": "Form Validation",
+          "content": "Use JavaScript to validate required fields."
+        },
+        {
+          "id": 5,
+          "title": "CSS Styling",
+          "content": "Style CV layout, form, and buttons."
+        },
+        {
+          "id": 6,
+          "title": "Responsive Design",
+          "content": "Ensure CV and form display well on mobile devices."
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "title": "Pet Adoption Info Page",
+      "description": "Build a webpage to showcase pets available for adoption with images and details.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Project",
+          "content": "Create folder 'pet-adoption' with index.html and style.css."
+        },
+        {
+          "id": 2,
+          "title": "Header & Navigation",
+          "content": "Add site name and navigation links."
+        },
+        {
+          "id": 3,
+          "title": "Pet Cards",
+          "content": "Display pets with images, name, breed, age, and description."
+        },
+        {
+          "id": 4,
+          "title": "Adoption Details",
+          "content": "Include contact info or adoption process for each pet."
+        },
+        {
+          "id": 5,
+          "title": "CSS Styling",
+          "content": "Style cards, layout, and typography."
+        },
+        {
+          "id": 6,
+          "title": "Responsive Design",
+          "content": "Ensure pets display correctly on all screen sizes."
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "title": "Yoga Class Info Page",
+      "description": "Create a webpage to display yoga classes, schedules, and trainer info.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Project",
+          "content": "Create folder 'yoga-class' with index.html and style.css."
+        },
+        {
+          "id": 2,
+          "title": "Header & Hero Section",
+          "content": "Add site name, tagline, and a hero image."
+        },
+        {
+          "id": 3,
+          "title": "Class Schedule",
+          "content": "Display yoga classes with time, type, and instructor."
+        },
+        {
+          "id": 4,
+          "title": "Trainer Info",
+          "content": "Add section with trainer photos and bios."
+        },
+        {
+          "id": 5,
+          "title": "CSS Styling",
+          "content": "Style layout, fonts, colors, and cards."
+        },
+        {
+          "id": 6,
+          "title": "Responsive Design",
+          "content": "Make page mobile-friendly."
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "title": "Coffee Shop Menu Page",
+      "description": "Build a webpage displaying coffee shop menu with drinks, prices, and images.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Project",
+          "content": "Create folder 'coffee-shop-menu' with index.html and style.css."
+        },
+        {
+          "id": 2,
+          "title": "Header Section",
+          "content": "Add coffee shop name and navigation links."
+        },
+        {
+          "id": 3,
+          "title": "Menu Sections",
+          "content": "Add sections for Coffee, Tea, Snacks with item names and prices."
+        },
+        {
+          "id": 4,
+          "title": "Add Images",
+          "content": "Optionally add images for menu items."
+        },
+        {
+          "id": 5,
+          "title": "CSS Styling",
+          "content": "Style menu layout, colors, and fonts."
+        },
+        {
+          "id": 6,
+          "title": "Responsive Design",
+          "content": "Ensure menu looks good on mobile devices."
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "title": "Travel Packing Checklist",
+      "description": "Create a webpage to show a packing checklist for travelers with categories and items.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Project",
+          "content": "Create folder 'packing-checklist' with index.html and style.css."
+        },
+        {
+          "id": 2,
+          "title": "Header Section",
+          "content": "Add title and short description for checklist."
+        },
+        {
+          "id": 3,
+          "title": "Checklist Items",
+          "content": "Categorize items: Clothes, Electronics, Documents, Toiletries."
+        },
+        {
+          "id": 4,
+          "title": "Interactive Checkboxes",
+          "content": "Use checkboxes for each item to mark as packed."
+        },
+        {
+          "id": 5,
+          "title": "CSS Styling",
+          "content": "Style layout, categories, and checkboxes."
+        },
+        {
+          "id": 6,
+          "title": "Responsive Design",
+          "content": "Ensure checklist works on all devices."
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "title": "Fashion Store Catalog",
+      "description": "Build a fashion store catalog webpage with products, images, and prices.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Project",
+          "content": "Create folder 'fashion-store' with index.html and style.css."
+        },
+        {
+          "id": 2,
+          "title": "Header Section",
+          "content": "Add store name and navigation menu."
+        },
+        {
+          "id": 3,
+          "title": "Product Listings",
+          "content": "Show products with images, names, prices, and short description."
+        },
+        {
+          "id": 4,
+          "title": "Category Filter",
+          "content": "Optional: Add filters for clothing categories."
+        },
+        {
+          "id": 5,
+          "title": "CSS Styling",
+          "content": "Style grid layout, cards, and typography."
+        },
+        {
+          "id": 6,
+          "title": "Responsive Design",
+          "content": "Ensure catalog displays nicely on mobile devices."
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "title": "Birthday Invitation Website",
+      "description": "Create a birthday invitation webpage with event details, RSVP, and images.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Project",
+          "content": "Create folder 'birthday-invite' with index.html and style.css."
+        },
+        {
+          "id": 2,
+          "title": "Header & Event Info",
+          "content": "Add birthday person’s name, date, and venue."
+        },
+        {
+          "id": 3,
+          "title": "RSVP Form",
+          "content": "Include form fields for Name, Email, and message."
+        },
+        {
+          "id": 4,
+          "title": "Add Images",
+          "content": "Include birthday images or decorations."
+        },
+        {
+          "id": 5,
+          "title": "CSS Styling",
+          "content": "Style header, form, and images."
+        },
+        {
+          "id": 6,
+          "title": "Responsive Design",
+          "content": "Ensure page works well on mobile devices."
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "title": "Simple HTML Game (Tic Tac Toe)",
+      "description": "Create a simple Tic Tac Toe game using HTML, CSS, and JavaScript.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Project",
+          "content": "Create folder 'tic-tac-toe' with index.html, style.css, and main.js."
+        },
+        {
+          "id": 2,
+          "title": "HTML Grid",
+          "content": "Add 3x3 grid for the game using div elements."
+        },
+        {
+          "id": 3,
+          "title": "CSS Styling",
+          "content": "Style the grid, cells, and hover effects."
+        },
+        {
+          "id": 4,
+          "title": "Game Logic",
+          "content": "Use JS to handle player turns and mark X or O."
+        },
+        {
+          "id": 5,
+          "title": "Check Winner",
+          "content": "Implement logic to detect win or draw."
+        },
+        {
+          "id": 6,
+          "title": "Reset Game",
+          "content": "Add a button to reset the game board."
+        },
+        {
+          "id": 7,
+          "title": "Responsive Design",
+          "content": "Ensure game works well on mobile and desktop."
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "title": "E-commerce Product Page with Cart",
+      "description": "Build a simple product page where users can add items to a cart using JavaScript.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Project Setup",
+          "content": "Create folder 'product-cart' with index.html, style.css, and script.js."
+        },
+        {
+          "id": 2,
+          "title": "HTML Product Layout",
+          "content": "Add product image, name, description, price, and Add to Cart button."
+        },
+        {
+          "id": 3,
+          "title": "Cart UI",
+          "content": "Create a small cart box to show selected items and total price."
+        },
+        {
+          "id": 4,
+          "title": "JS Add to Cart Logic",
+          "content": "Use arrays to store cart items and update UI dynamically."
+        },
+        {
+          "id": 5,
+          "title": "Update Cart Count",
+          "content": "Show number of items in the cart in the navbar or corner badge."
+        },
+        {
+          "id": 6,
+          "title": "Remove Items",
+          "content": "Add remove button for each cart item."
+        },
+        {
+          "id": 7,
+          "title": "Styling",
+          "content": "Style the product page and cart with CSS."
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "title": "Online Quiz App with Score Tracking",
+      "description": "Create a quiz app that stores score and shows results at the end.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Files",
+          "content": "Create index.html, style.css, and quiz.js."
+        },
+        {
+          "id": 2,
+          "title": "Question Array",
+          "content": "Prepare an array of question objects with options and answers."
+        },
+        {
+          "id": 3,
+          "title": "Quiz UI",
+          "content": "Build an interface to display a question and multiple options."
+        },
+        {
+          "id": 4,
+          "title": "Option Selection Logic",
+          "content": "Add event listeners to options and move to next question."
+        },
+        {
+          "id": 5,
+          "title": "Score Counter",
+          "content": "Increase score when user selects correct answer."
+        },
+        {
+          "id": 6,
+          "title": "Result Page",
+          "content": "Show final score and restart button at the end."
+        },
+        {
+          "id": 7,
+          "title": "Styling",
+          "content": "Add attractive colors and animations."
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "title": "College Event Registration Website",
+      "description": "Create a website for students to register for events with a simple form.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Project Files",
+          "content": "Create index.html, style.css, and script.js."
+        },
+        {
+          "id": 2,
+          "title": "Event List",
+          "content": "Add list of events with descriptions."
+        },
+        {
+          "id": 3,
+          "title": "Registration Form",
+          "content": "Add form fields: Name, Email, Department, Event Selection."
+        },
+        {
+          "id": 4,
+          "title": "Form Validation",
+          "content": "Validate empty fields before submitting."
+        },
+        {
+          "id": 5,
+          "title": "Success Page",
+          "content": "Show a confirmation message after registration."
+        },
+        {
+          "id": 6,
+          "title": "Store Entries (Optional)",
+          "content": "Save registered users in an array (temporary)."
+        },
+        {
+          "id": 7,
+          "title": "Styling",
+          "content": "Design event cards and form with modern styling."
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "title": "Student Attendance Management",
+      "description": "Build a simple web tool to mark and display student attendance.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Project Setup",
+          "content": "Create main files: index.html, style.css, script.js.",
+          "order": 1
+        },
+        {
+          "id": 2,
+          "title": "Student List",
+          "content": "Add a simple list/table of student names.",
+          "order": 2
+        },
+        {
+          "id": 3,
+          "title": "Attendance Buttons",
+          "content": "Add Present/Absent buttons next to each name.",
+          "order": 3
+        },
+        {
+          "id": 4,
+          "title": "JS Logic",
+          "content": "Store attendance values (P/A) in an array.",
+          "order": 4
+        },
+        {
+          "id": 5,
+          "title": "Summary Section",
+          "content": "Show total present/absent count.",
+          "order": 5
+        },
+        {
+          "id": 6,
+          "title": "Data Reset",
+          "content": "Add a Reset Attendance button.",
+          "order": 6
+        },
+        {
+          "id": 7,
+          "title": "Styling",
+          "content": "Design the table and buttons with CSS.",
+          "order": 7
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "title": "Simple Blogging Platform (Posts & Comments)",
+      "description": "Create a simple blog where users can add posts and comments (local only).",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Files",
+          "content": "Create index.html, blog.css, and blog.js."
+        },
+        {
+          "id": 2,
+          "title": "Post Form",
+          "content": "Add fields for Title, Content, and Post Button."
+        },
+        {
+          "id": 3,
+          "title": "Display Posts",
+          "content": "Show posts using JS-generated HTML blocks."
+        },
+        {
+          "id": 4,
+          "title": "Comment Form",
+          "content": "Add comment section for each post."
+        },
+        {
+          "id": 5,
+          "title": "Store Comments",
+          "content": "Store comments inside post objects."
+        },
+        {
+          "id": 6,
+          "title": "Delete Post",
+          "content": "Add delete option for each post."
+        },
+        {
+          "id": 7,
+          "title": "Styling",
+          "content": "Style posts and comments neatly."
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "title": "Online Portfolio with Contact Form",
+      "description": "Create a personal portfolio website with projects and contact form.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Basic Structure",
+          "content": "Add sections: Home, About, Skills, Projects, Contact."
+        },
+        {
+          "id": 2,
+          "title": "Hero Section",
+          "content": "Add your introduction and a photo."
+        },
+        {
+          "id": 3,
+          "title": "Projects Section",
+          "content": "List projects using cards with images."
+        },
+        {
+          "id": 4,
+          "title": "Contact Form",
+          "content": "Add fields for Name, Email, Message."
+        },
+        {
+          "id": 5,
+          "title": "JS Form Handling",
+          "content": "Show alert on form submission."
+        },
+        {
+          "id": 6,
+          "title": "Responsive Design",
+          "content": "Make website work on mobile and desktop."
+        },
+        {
+          "id": 7,
+          "title": "Styling",
+          "content": "Use modern fonts and colors."
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "title": "Movie Review Website (API Integration)",
+      "description": "Create a website to search and display movie details using an external API.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Files",
+          "content": "Create index.html, style.css, and script.js."
+        },
+        {
+          "id": 2,
+          "title": "Search Bar",
+          "content": "Add input box and search button."
+        },
+        {
+          "id": 3,
+          "title": "API Request",
+          "content": "Use OMDB API or TMDB API to fetch movie details."
+        },
+        {
+          "id": 4,
+          "title": "Display Results",
+          "content": "Show movie poster, rating, cast, director, and plot."
+        },
+        {
+          "id": 5,
+          "title": "Error Handling",
+          "content": "Show message if movie not found."
+        },
+        {
+          "id": 6,
+          "title": "Review Section",
+          "content": "Allow users to write movie reviews (local storage optional)."
+        },
+        {
+          "id": 7,
+          "title": "Styling",
+          "content": "Design search UI and result cards."
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "title": "Weather App (Real-time API)",
+      "description": "Build an app that shows live weather details of any city.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Basic Setup",
+          "content": "Create index.html, style.css, weather.js."
+        },
+        {
+          "id": 2,
+          "title": "Search UI",
+          "content": "Create input box to enter city name."
+        },
+        {
+          "id": 3,
+          "title": "API Call",
+          "content": "Use OpenWeatherMap API to fetch weather data."
+        },
+        {
+          "id": 4,
+          "title": "Display Data",
+          "content": "Show temperature, humidity, wind speed, and condition icon."
+        },
+        {
+          "id": 5,
+          "title": "Error Handling",
+          "content": "Handle invalid city names."
+        },
+        {
+          "id": 6,
+          "title": "Background Change",
+          "content": "Change background based on real-time weather."
+        },
+        {
+          "id": 7,
+          "title": "Styling",
+          "content": "Style container with glassmorphism or cards."
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "title": "Chatbot Webpage (JS-based)",
+      "description": "Create a simple chatbot interface with pre-defined responses.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Files",
+          "content": "Create index.html, chatbot.css, chatbot.js."
+        },
+        {
+          "id": 2,
+          "title": "Chat UI",
+          "content": "Design chat container with message bubbles."
+        },
+        {
+          "id": 3,
+          "title": "Input Field",
+          "content": "Add text box and send button."
+        },
+        {
+          "id": 4,
+          "title": "Predefined Responses",
+          "content": "Add if-else or keyword-based responses."
+        },
+        {
+          "id": 5,
+          "title": "Display Messages",
+          "content": "Add user and bot messages to chat area."
+        },
+        {
+          "id": 6,
+          "title": "Scroll Handling",
+          "content": "Auto-scroll when new messages appear."
+        },
+        {
+          "id": 7,
+          "title": "Styling",
+          "content": "Design chat bubbles and layout."
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "title": "Online Book Store with Search",
+      "description": "Create a book listing website with search functionality.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Structure",
+          "content": "Create index.html, style.css, books.js."
+        },
+        {
+          "id": 2,
+          "title": "Book Data",
+          "content": "Prepare an array of book objects with title, author, price, and image."
+        },
+        {
+          "id": 3,
+          "title": "Book Cards",
+          "content": "Display books in grid layout using JS."
+        },
+        {
+          "id": 4,
+          "title": "Search Function",
+          "content": "Filter books by title or author."
+        },
+        {
+          "id": 5,
+          "title": "Category Filter",
+          "content": "Add optional genre filter."
+        },
+        {
+          "id": 6,
+          "title": "Book Details Popup",
+          "content": "Show full details when a book is clicked."
+        },
+        {
+          "id": 7,
+          "title": "Styling",
+          "content": "Add clean card design with hover effects."
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "title": "Travel Booking Form",
+      "description": "Build a simple travel booking form with fields for destination, dates, and passenger details.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Files",
+          "content": "Create index.html, style.css, and script.js."
+        },
+        {
+          "id": 2,
+          "title": "Form Structure",
+          "content": "Add inputs for destination, travel dates, number of travelers, and contact info."
+        },
+        {
+          "id": 3,
+          "title": "Dropdown Options",
+          "content": "Add select menus for travel type (Flight/Train/Bus)."
+        },
+        {
+          "id": 4,
+          "title": "Form Validation",
+          "content": "Validate fields before submitting."
+        },
+        {
+          "id": 5,
+          "title": "Confirmation Message",
+          "content": "Show a popup or message after form submission."
+        },
+        {
+          "id": 6,
+          "title": "Reset Button",
+          "content": "Allow users to clear all fields."
+        },
+        {
+          "id": 7,
+          "title": "Styling",
+          "content": "Add clean layout with spacing and modern form styles."
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "title": "Task Management Web App (CRUD)",
+      "description": "Create a to-do/task manager where users can add, edit, delete, and complete tasks.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Project Setup",
+          "content": "Create index.html, style.css, and app.js."
+        },
+        {
+          "id": 2,
+          "title": "Task Input",
+          "content": "Add input box and Add Task button."
+        },
+        {
+          "id": 3,
+          "title": "Task List UI",
+          "content": "Display tasks using list items created by JS."
+        },
+        {
+          "id": 4,
+          "title": "Add Task Logic",
+          "content": "Push new tasks into array and show on screen."
+        },
+        {
+          "id": 5,
+          "title": "Edit & Delete",
+          "content": "Add update and delete icons for each task."
+        },
+        {
+          "id": 6,
+          "title": "Mark Complete",
+          "content": "Allow marking tasks as done with strikethrough."
+        },
+        {
+          "id": 7,
+          "title": "Styling",
+          "content": "Add modern card-style UI."
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "title": "Expense Tracker Website",
+      "description": "Build an app to track daily expenses with totals and history.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Files",
+          "content": "Create index.html, style.css, and tracker.js."
+        },
+        {
+          "id": 2,
+          "title": "Input Fields",
+          "content": "Add fields for amount, category, and description."
+        },
+        {
+          "id": 3,
+          "title": "Add Transaction",
+          "content": "Push expense objects into an array and show them in a list."
+        },
+        {
+          "id": 4,
+          "title": "Income/Expense Filter",
+          "content": "Allow filtering by category or type."
+        },
+        {
+          "id": 5,
+          "title": "Total Calculation",
+          "content": "Calculate and display monthly total automatically."
+        },
+        {
+          "id": 6,
+          "title": "Delete Record",
+          "content": "Allow removing any expense entry."
+        },
+        {
+          "id": 7,
+          "title": "Styling",
+          "content": "Use card layout and modern typography."
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "title": "Hotel Booking Landing Page",
+      "description": "Create a landing page for a hotel with images, offers, and a booking form.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Project Structure",
+          "content": "Create index.html, style.css, and script.js."
+        },
+        {
+          "id": 2,
+          "title": "Hero Banner",
+          "content": "Add hotel image with title and tagline."
+        },
+        {
+          "id": 3,
+          "title": "Room Cards",
+          "content": "Add different room types with images and prices."
+        },
+        {
+          "id": 4,
+          "title": "Booking Form",
+          "content": "Add check-in/out dates and number of guests."
+        },
+        {
+          "id": 5,
+          "title": "Features Section",
+          "content": "Highlight amenities like WiFi, pool, breakfast."
+        },
+        {
+          "id": 6,
+          "title": "Contact Section",
+          "content": "Add hotel contact map and phone number."
+        },
+        {
+          "id": 7,
+          "title": "Styling",
+          "content": "Design layout with premium hotel theme."
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "title": "Fitness Tracker Page",
+      "description": "Build a basic fitness tracking webpage to log workouts, calories, and goals.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Files",
+          "content": "Create index.html, style.css, and fitness.js."
+        },
+        {
+          "id": 2,
+          "title": "Workout Log Form",
+          "content": "Add fields for exercise name, sets, reps, and calories."
+        },
+        {
+          "id": 3,
+          "title": "Show Logs",
+          "content": "Display recorded workouts using JS list rendering."
+        },
+        {
+          "id": 4,
+          "title": "Daily Summary",
+          "content": "Calculate total calories burned."
+        },
+        {
+          "id": 5,
+          "title": "Progress Bar",
+          "content": "Show visual progress toward a daily goal."
+        },
+        {
+          "id": 6,
+          "title": "Delete Logs",
+          "content": "Allow removing old workout entries."
+        },
+        {
+          "id": 7,
+          "title": "Styling",
+          "content": "Use sporty colors and clean dashboard layout."
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "title": "Restaurant Ordering System",
+      "description": "Create a food ordering web interface with menu items and order summary.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Structure",
+          "content": "Create index.html, style.css, and order.js."
+        },
+        {
+          "id": 2,
+          "title": "Menu Items",
+          "content": "List food items with image, name, and price."
+        },
+        {
+          "id": 3,
+          "title": "Add to Order",
+          "content": "Add button to add selected item to order list."
+        },
+        {
+          "id": 4,
+          "title": "Order Summary",
+          "content": "Show selected items, quantity, and total price."
+        },
+        {
+          "id": 5,
+          "title": "Increase/Decrease Quantity",
+          "content": "Allow updating item quantity."
+        },
+        {
+          "id": 6,
+          "title": "Checkout UI",
+          "content": "Display final order with place order button."
+        },
+        {
+          "id": 7,
+          "title": "Styling",
+          "content": "Use restaurant-style colors and food card design."
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "title": "Music Player Web App",
+      "description": "Build a music player with play, pause, next, and progress bar controls.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Project Setup",
+          "content": "Create index.html, style.css, and player.js."
+        },
+        {
+          "id": 2,
+          "title": "Audio Files",
+          "content": "Add mp3 files in a 'music' folder."
+        },
+        {
+          "id": 3,
+          "title": "UI Layout",
+          "content": "Add song title, play/pause button, next/prev buttons."
+        },
+        {
+          "id": 4,
+          "title": "JS Audio Object",
+          "content": "Load songs using the Audio() constructor."
+        },
+        {
+          "id": 5,
+          "title": "Progress Bar",
+          "content": "Update progress as song plays."
+        },
+        {
+          "id": 6,
+          "title": "Playlist",
+          "content": "Add multiple songs and switch using next/prev."
+        },
+        {
+          "id": 7,
+          "title": "Styling",
+          "content": "Design modern music player interface."
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "title": "Digital Library System",
+      "description": "Create a digital library interface to list books, borrow them, and return them (local only).",
+      "steps": [
+        {
+          "id": 1,
+          "title": "File Setup",
+          "content": "Create index.html, style.css, and library.js."
+        },
+        {
+          "id": 2,
+          "title": "Book List Array",
+          "content": "Prepare an array of books with titles and availability."
+        },
+        {
+          "id": 3,
+          "title": "Display Books",
+          "content": "Render books in a table or grid."
+        },
+        {
+          "id": 4,
+          "title": "Borrow Button",
+          "content": "Change availability to 'borrowed' when clicked."
+        },
+        {
+          "id": 5,
+          "title": "Return Button",
+          "content": "Allow returning books to make them available again."
+        },
+        {
+          "id": 6,
+          "title": "Search Feature",
+          "content": "Add search bar to filter books."
+        },
+        {
+          "id": 7,
+          "title": "Styling",
+          "content": "Use library theme UI with neat table formatting."
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "title": "Online Voting/Poll Website",
+      "description": "Create a voting website where users can vote for options and see live results.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Files",
+          "content": "Create index.html, style.css, and poll.js."
+        },
+        {
+          "id": 2,
+          "title": "Poll Question",
+          "content": "Display a question and multiple answer choices."
+        },
+        {
+          "id": 3,
+          "title": "Vote Logic",
+          "content": "Store votes using JS arrays or localStorage."
+        },
+        {
+          "id": 4,
+          "title": "Result Bar",
+          "content": "Show percentage bars for each choice."
+        },
+        {
+          "id": 5,
+          "title": "Prevent Multiple Votes",
+          "content": "Disable voting again using localStorage."
+        },
+        {
+          "id": 6,
+          "title": "Reset Option",
+          "content": "Add a reset button (admin use only)."
+        },
+        {
+          "id": 7,
+          "title": "Styling",
+          "content": "Style voting options and results cleanly."
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "title": "Event Countdown Page",
+      "description": "Create a countdown timer for an event with days, hours, minutes, and seconds.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Basic Files",
+          "content": "Create index.html, style.css, and timer.js."
+        },
+        {
+          "id": 2,
+          "title": "Date Input",
+          "content": "Add option to set event date."
+        },
+        {
+          "id": 3,
+          "title": "Countdown Logic",
+          "content": "Use setInterval to update remaining time."
+        },
+        {
+          "id": 4,
+          "title": "Time Calculation",
+          "content": "Calculate days, hours, minutes, and seconds dynamically."
+        },
+        {
+          "id": 5,
+          "title": "Event Reached",
+          "content": "Show message when countdown reaches zero."
+        },
+        {
+          "id": 6,
+          "title": "Animations",
+          "content": "Add smooth timer animations for numbers."
+        },
+        {
+          "id": 7,
+          "title": "Styling",
+          "content": "Use large fonts and centered layout."
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "title": "Social Media Profile Page Clone",
+      "description": "Create a simple clone of a social media profile page with posts, profile photo, and info.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Project",
+          "content": "Create index.html, style.css, and script.js."
+        },
+        {
+          "id": 2,
+          "title": "Profile Header",
+          "content": "Add profile picture, username, and bio section."
+        },
+        {
+          "id": 3,
+          "title": "Posts Layout",
+          "content": "Create grid/list to display user posts."
+        },
+        {
+          "id": 4,
+          "title": "Follow Button",
+          "content": "Add a follow/unfollow interactive button with JS."
+        },
+        {
+          "id": 5,
+          "title": "Post Interactions",
+          "content": "Add like button and like counter."
+        },
+        {
+          "id": 6,
+          "title": "Responsive Layout",
+          "content": "Make profile look good on mobile screens."
+        },
+        {
+          "id": 7,
+          "title": "Styling",
+          "content": "Use modern social media-style UI design."
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "title": "Online Resume Builder",
+      "description": "Create a tool where users enter details and generate a formatted resume.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Basic Setup",
+          "content": "Create index.html, style.css, and resume.js."
+        },
+        {
+          "id": 2,
+          "title": "Input Form",
+          "content": "Add fields for name, education, skills, and experience."
+        },
+        {
+          "id": 3,
+          "title": "Preview Section",
+          "content": "Show live preview of resume layout."
+        },
+        {
+          "id": 4,
+          "title": "Template Design",
+          "content": "Create a clean resume template using CSS."
+        },
+        {
+          "id": 5,
+          "title": "Generate Resume",
+          "content": "Fill the template dynamically using JS."
+        },
+        {
+          "id": 6,
+          "title": "Download Button",
+          "content": "Allow downloading resume as PDF using print() feature."
+        },
+        {
+          "id": 7,
+          "title": "Styling",
+          "content": "Make resume layout professional and clean."
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "title": "Study Notes Sharing Platform",
+      "description": "Create a small platform to upload, list, and view study notes.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Project Files",
+          "content": "Create index.html, style.css, and notes.js."
+        },
+        {
+          "id": 2,
+          "title": "Add Note Form",
+          "content": "Allow entering title and content for a note."
+        },
+        {
+          "id": 3,
+          "title": "Store Notes",
+          "content": "Save notes using localStorage."
+        },
+        {
+          "id": 4,
+          "title": "Show Notes",
+          "content": "Display saved notes in cards."
+        },
+        {
+          "id": 5,
+          "title": "Delete Notes",
+          "content": "Allow removing any note."
+        },
+        {
+          "id": 6,
+          "title": "Search Notes",
+          "content": "Enable searching notes by title."
+        },
+        {
+          "id": 7,
+          "title": "Styling",
+          "content": "Create clean notes interface with card designs."
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "title": "Car Rental Booking Page",
+      "description": "Build a webpage where users can select a car, choose dates, and calculate rental price.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Files",
+          "content": "Create index.html, style.css, and rental.js."
+        },
+        {
+          "id": 2,
+          "title": "Car List",
+          "content": "Add car cards with image, model, and price/day."
+        },
+        {
+          "id": 3,
+          "title": "Booking Form",
+          "content": "Add pickup date, return date, and car selection."
+        },
+        {
+          "id": 4,
+          "title": "Price Calculation",
+          "content": "Calculate total price based on number of days."
+        },
+        {
+          "id": 5,
+          "title": "Confirm Booking",
+          "content": "Show booking summary after form submit."
+        },
+        {
+          "id": 6,
+          "title": "Validation",
+          "content": "Check date selection validity."
+        },
+        {
+          "id": 7,
+          "title": "Styling",
+          "content": "Use automotive theme with clean layout."
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "title": "Online Donation Website",
+      "description": "Create a donation page for NGOs or causes with payment simulation.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Files",
+          "content": "Create index.html, donations.css, and donations.js."
+        },
+        {
+          "id": 2,
+          "title": "Donation Options",
+          "content": "Add preset donation buttons (₹100, ₹500, ₹1000)."
+        },
+        {
+          "id": 3,
+          "title": "Custom Amount",
+          "content": "Allow user to enter a custom donation amount."
+        },
+        {
+          "id": 4,
+          "title": "Form Submission",
+          "content": "Simulate payment confirmation message."
+        },
+        {
+          "id": 5,
+          "title": "Impact Section",
+          "content": "Show how donations will be used."
+        },
+        {
+          "id": 6,
+          "title": "Contact Section",
+          "content": "Add NGO contact details."
+        },
+        {
+          "id": 7,
+          "title": "Styling",
+          "content": "Make design emotional and trust-building."
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "title": "Fashion E-commerce Site",
+      "description": "Create a simple fashion store with product listings, filters, and cart.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Base Setup",
+          "content": "Create HTML, CSS, and JS files."
+        },
+        {
+          "id": 2,
+          "title": "Product Grid",
+          "content": "Display clothes with image, title, and price."
+        },
+        {
+          "id": 3,
+          "title": "Filters",
+          "content": "Add filters like category, size, and price range."
+        },
+        {
+          "id": 4,
+          "title": "Add to Cart",
+          "content": "Allow users to add products to cart using JS."
+        },
+        {
+          "id": 5,
+          "title": "Cart Page",
+          "content": "Show cart items, update quantity, and total."
+        },
+        {
+          "id": 6,
+          "title": "Checkout UI",
+          "content": "Create simple checkout information form."
+        },
+        {
+          "id": 7,
+          "title": "Styling",
+          "content": "Use modern fashion theme colors and grid layout."
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "title": "News Aggregator Page (API)",
+      "description": "Create a page that fetches and displays news from a public API.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup",
+          "content": "Create index.html, style.css, and news.js."
+        },
+        {
+          "id": 2,
+          "title": "API Setup",
+          "content": "Use fetch() to get articles from news API."
+        },
+        {
+          "id": 3,
+          "title": "Display Articles",
+          "content": "Show news title, image, and link to full article."
+        },
+        {
+          "id": 4,
+          "title": "Search News",
+          "content": "Add a search bar to filter topics via API request."
+        },
+        {
+          "id": 5,
+          "title": "Category Filters",
+          "content": "Add buttons like Sports, Tech, World, Business."
+        },
+        {
+          "id": 6,
+          "title": "Loading State",
+          "content": "Show loading animation while fetching data."
+        },
+        {
+          "id": 7,
+          "title": "Styling",
+          "content": "Use cards and grid layout for news items."
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "title": "Food Recipe Search & Filter",
+      "description": "Create a recipe finder with filters for ingredients and categories.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Project Structure",
+          "content": "Create HTML, CSS, and JS files."
+        },
+        {
+          "id": 2,
+          "title": "Recipe Cards",
+          "content": "Show recipe image, name, and ingredients."
+        },
+        {
+          "id": 3,
+          "title": "Search Bar",
+          "content": "Search recipes by name."
+        },
+        {
+          "id": 4,
+          "title": "Category Filter",
+          "content": "Allow filtering by cuisine or type (veg/non-veg)."
+        },
+        {
+          "id": 5,
+          "title": "Details Modal",
+          "content": "Clicking recipe opens full instructions popup."
+        },
+        {
+          "id": 6,
+          "title": "Data Source",
+          "content": "Use hardcoded JSON or small API."
+        },
+        {
+          "id": 7,
+          "title": "Styling",
+          "content": "Make recipe cards colorful and attractive."
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "title": "Photo Editing Web Tool (Basic Filters)",
+      "description": "Create a mini photo editor with filters like brightness, contrast, and grayscale.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Project",
+          "content": "Create index.html, style.css, and editor.js."
+        },
+        {
+          "id": 2,
+          "title": "Image Upload",
+          "content": "Allow user to upload an image."
+        },
+        {
+          "id": 3,
+          "title": "Filter Controls",
+          "content": "Add sliders for brightness, contrast, blur, grayscale."
+        },
+        {
+          "id": 4,
+          "title": "Apply Filters",
+          "content": "Use CSS filter property to update image preview."
+        },
+        {
+          "id": 5,
+          "title": "Download Edited Photo",
+          "content": "Convert edited image to canvas and download."
+        },
+        {
+          "id": 6,
+          "title": "Reset Filters",
+          "content": "Allow resetting all applied filters."
+        },
+        {
+          "id": 7,
+          "title": "Styling",
+          "content": "Design photo editor with tool panel layout."
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "title": "Portfolio with Lightbox Gallery",
+      "description": "Create portfolio with image gallery that opens in lightbox popup.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Files",
+          "content": "Create index.html, gallery.css, and gallery.js."
+        },
+        {
+          "id": 2,
+          "title": "Portfolio Sections",
+          "content": "Add About, Skills, Projects, and Contact sections."
+        },
+        {
+          "id": 3,
+          "title": "Gallery Grid",
+          "content": "Show project images in grid layout."
+        },
+        {
+          "id": 4,
+          "title": "Lightbox Popup",
+          "content": "Open full image on click using JS modal."
+        },
+        {
+          "id": 5,
+          "title": "Navigation",
+          "content": "Allow next/previous image buttons."
+        },
+        {
+          "id": 6,
+          "title": "Responsive Design",
+          "content": "Make grid and lightbox mobile-friendly."
+        },
+        {
+          "id": 7,
+          "title": "Styling",
+          "content": "Use clean portfolio theme with minimal design."
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "title": "Portfolio with Lightbox Gallery",
+      "description": "Create portfolio with image gallery that opens in lightbox popup.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Files",
+          "content": "Create index.html, gallery.css, and gallery.js."
+        },
+        {
+          "id": 2,
+          "title": "Portfolio Sections",
+          "content": "Add About, Skills, Projects, and Contact sections."
+        },
+        {
+          "id": 3,
+          "title": "Gallery Grid",
+          "content": "Show project images in grid layout."
+        },
+        {
+          "id": 4,
+          "title": "Lightbox Popup",
+          "content": "Open full image on click using JS modal."
+        },
+        {
+          "id": 5,
+          "title": "Navigation",
+          "content": "Allow next/previous image buttons."
+        },
+        {
+          "id": 6,
+          "title": "Responsive Design",
+          "content": "Make grid and lightbox mobile-friendly."
+        },
+        {
+          "id": 7,
+          "title": "Styling",
+          "content": "Use clean portfolio theme with minimal design."
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "title": "Language Learning Flashcards",
+      "description": "Create a flashcard website to practice new vocabulary words.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Files",
+          "content": "Create index.html, flash.css, and flash.js."
+        },
+        {
+          "id": 2,
+          "title": "Flashcard Structure",
+          "content": "Design card front (word) and back (meaning)."
+        },
+        {
+          "id": 3,
+          "title": "Flip Animation",
+          "content": "Use CSS transitions to flip card on click."
+        },
+        {
+          "id": 4,
+          "title": "Card Data",
+          "content": "Store list of words and meanings in an array."
+        },
+        {
+          "id": 5,
+          "title": "Navigation",
+          "content": "Add Next and Previous buttons."
+        },
+        {
+          "id": 6,
+          "title": "Progress Tracking",
+          "content": "Show how many words completed."
+        },
+        {
+          "id": 7,
+          "title": "Responsive Design",
+          "content": "Make flashcards fit small screens."
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "title": "Online Quiz with Timer & Leaderboard",
+      "description": "Build a quiz app with countdown timer and leaderboard ranking.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Initialize Project",
+          "content": "Create index.html, quiz.css, and quiz.js."
+        },
+        {
+          "id": 2,
+          "title": "Quiz UI",
+          "content": "Add question area, four options, and next button."
+        },
+        {
+          "id": 3,
+          "title": "Questions Data",
+          "content": "Store MCQ questions in JavaScript array."
+        },
+        {
+          "id": 4,
+          "title": "Timer",
+          "content": "Add countdown timer for each question."
+        },
+        {
+          "id": 5,
+          "title": "Score Logic",
+          "content": "Increase score for correct answer."
+        },
+        {
+          "id": 6,
+          "title": "Leaderboard",
+          "content": "Save score to localStorage and display ranking."
+        },
+        {
+          "id": 7,
+          "title": "End Screen",
+          "content": "Show final score and play again button."
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "title": "Fitness Class Schedule Web App",
+      "description": "Create a website showing weekly fitness class schedules.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Project Setup",
+          "content": "Create index.html, schedule.css, schedule.js."
+        },
+        {
+          "id": 2,
+          "title": "Weekly Grid",
+          "content": "Create table layout for days and time slots."
+        },
+        {
+          "id": 3,
+          "title": "Add Classes",
+          "content": "Add Yoga, Cardio, Zumba, HIIT sessions."
+        },
+        {
+          "id": 4,
+          "title": "Filter System",
+          "content": "Filter classes by instructor or type."
+        },
+        {
+          "id": 5,
+          "title": "Highlight Active Class",
+          "content": "Highlight current ongoing class."
+        },
+        {
+          "id": 6,
+          "title": "Signup Button",
+          "content": "Add a button to join a class."
+        },
+        {
+          "id": 7,
+          "title": "Responsive Layout",
+          "content": "Optimize for mobile and tablets."
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "title": "Movie Ticket Booking Simulator",
+      "description": "A simple simulation of booking movie seats online.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Files",
+          "content": "Create index.html, seats.css, seats.js."
+        },
+        {
+          "id": 2,
+          "title": "Theatre Layout",
+          "content": "Create rows of seats using CSS grid."
+        },
+        {
+          "id": 3,
+          "title": "Seat Selection",
+          "content": "Allow user to select/deselect seats using JS."
+        },
+        {
+          "id": 4,
+          "title": "Price Calculation",
+          "content": "Calculate total price based on selected seats."
+        },
+        {
+          "id": 5,
+          "title": "Persist Data",
+          "content": "Use localStorage to save selected seats."
+        },
+        {
+          "id": 6,
+          "title": "Movie Dropdown",
+          "content": "Select movie to update ticket price."
+        },
+        {
+          "id": 7,
+          "title": "Confirmation Screen",
+          "content": "Show summary of selected seats and total."
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "title": "Full E-commerce Website with Payment Integration",
+      "description": "Build a complete e-commerce website with product pages, cart, checkout, and online payments.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Project",
+          "content": "Initialize project with index.html, product.html, cart.html, styles.css, app.js."
+        },
+        {
+          "id": 2,
+          "title": "Product Listings",
+          "content": "Create product grid with images, price, and Buy button."
+        },
+        {
+          "id": 3,
+          "title": "Cart System",
+          "content": "Use JS to add/remove items from cart using localStorage."
+        },
+        {
+          "id": 4,
+          "title": "Checkout Page",
+          "content": "Create billing form and order summary."
+        },
+        {
+          "id": 5,
+          "title": "Payment Gateway",
+          "content": "Integrate Stripe or Razorpay for payments."
+        },
+        {
+          "id": 6,
+          "title": "Order Confirmation",
+          "content": "Show transaction status and order details."
+        },
+        {
+          "id": 7,
+          "title": "Admin Panel",
+          "content": "Add product management system with CRUD."
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "title": "Online Food Delivery System",
+      "description": "Create a Swiggy/Zomato-style food ordering system.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Files",
+          "content": "Create index.html, restaurant.html, cart.html, food.css, food.js."
+        },
+        {
+          "id": 2,
+          "title": "Restaurant List",
+          "content": "Display restaurants with image, rating, and delivery time."
+        },
+        {
+          "id": 3,
+          "title": "Menu Page",
+          "content": "List foods with Add to Cart buttons."
+        },
+        {
+          "id": 4,
+          "title": "Cart Logic",
+          "content": "Add selected food items to cart using JS arrays."
+        },
+        {
+          "id": 5,
+          "title": "Checkout",
+          "content": "Create form for address and payment selection."
+        },
+        {
+          "id": 6,
+          "title": "Order Tracking",
+          "content": "Add order status like Accepted, Cooking, Out for Delivery."
+        },
+        {
+          "id": 7,
+          "title": "Responsive UI",
+          "content": "Make it mobile-first like Swiggy."
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "title": "College Management System",
+      "description": "Build a system to manage students, teachers, subjects, and attendance.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Project Setup",
+          "content": "Create dashboard.html, admin.css, and admin.js."
+        },
+        {
+          "id": 2,
+          "title": "Student Module",
+          "content": "Add student registration and view list."
+        },
+        {
+          "id": 3,
+          "title": "Teachers Module",
+          "content": "Create teacher profiles and subjects assigned."
+        },
+        {
+          "id": 4,
+          "title": "Attendance System",
+          "content": "Mark present/absent using radio buttons."
+        },
+        {
+          "id": 5,
+          "title": "Timetable",
+          "content": "Create timetable for different departments."
+        },
+        {
+          "id": 6,
+          "title": "Exam Section",
+          "content": "Add marks, results, and grade display."
+        },
+        {
+          "id": 7,
+          "title": "Admin Login",
+          "content": "Add authentication for admin control."
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "title": "Online Exam Portal with Timer",
+      "description": "Create an exam portal with multiple-choice questions and countdown timer.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Files",
+          "content": "Create exam.html, exam.css, and exam.js."
+        },
+        {
+          "id": 2,
+          "title": "Exam UI",
+          "content": "Add question area, options, next button, and progress bar."
+        },
+        {
+          "id": 3,
+          "title": "Questions Data",
+          "content": "Store questions and options in JS array."
+        },
+        {
+          "id": 4,
+          "title": "Timer",
+          "content": "Add countdown timer for exam duration."
+        },
+        {
+          "id": 5,
+          "title": "Submit Logic",
+          "content": "Auto-submit when timer ends."
+        },
+        {
+          "id": 6,
+          "title": "Results Page",
+          "content": "Show score, correct answers, and review."
+        },
+        {
+          "id": 7,
+          "title": "Authentication",
+          "content": "Add login system for students."
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "title": "Blogging Platform with Authentication",
+      "description": "Develop a blogging system with user login, writing posts, and comments.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Init Project",
+          "content": "Create login.html, dashboard.html, blog.css, blog.js."
+        },
+        {
+          "id": 2,
+          "title": "User Auth",
+          "content": "Implement login/signup using localStorage or backend API."
+        },
+        {
+          "id": 3,
+          "title": "Write Posts",
+          "content": "Create editor for writing and saving posts."
+        },
+        {
+          "id": 4,
+          "title": "Show Posts",
+          "content": "Display posts on homepage in card format."
+        },
+        {
+          "id": 5,
+          "title": "Comments",
+          "content": "Add comment box for users."
+        },
+        {
+          "id": 6,
+          "title": "Profile System",
+          "content": "Create user profile and settings."
+        },
+        {
+          "id": 7,
+          "title": "Admin Access",
+          "content": "Admin can delete or block posts."
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "title": "Online Event Ticket Booking System",
+      "description": "Create a platform to book tickets for concerts, events, and shows.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Project Setup",
+          "content": "Create index.html, events.html, booking.html, style.css, app.js."
+        },
+        {
+          "id": 2,
+          "title": "Event Listings",
+          "content": "Show event cards with date, venue, and Book Now button."
+        },
+        {
+          "id": 3,
+          "title": "Seat Selection",
+          "content": "Add visual seat map using grid layout."
+        },
+        {
+          "id": 4,
+          "title": "Booking Form",
+          "content": "Create form for user details and ticket quantity."
+        },
+        {
+          "id": 5,
+          "title": "Ticket Price Calculation",
+          "content": "Calculate total based on seat class and quantity."
+        },
+        {
+          "id": 6,
+          "title": "Payment Integration",
+          "content": "Use Razorpay or Stripe for payments."
+        },
+        {
+          "id": 7,
+          "title": "Booking Confirmation",
+          "content": "Show ticket number and downloadable ticket."
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "title": "Multi-user Chat Application",
+      "description": "Build a real-time chat app where multiple users can send messages.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Create UI",
+          "content": "Create chat.html, chat.css with message list and input box."
+        },
+        {
+          "id": 2,
+          "title": "User Login",
+          "content": "Ask user for a username before entering chatroom."
+        },
+        {
+          "id": 3,
+          "title": "WebSocket Setup",
+          "content": "Use Socket.io for real-time communication."
+        },
+        {
+          "id": 4,
+          "title": "Send & Receive Messages",
+          "content": "Broadcast messages to all connected users."
+        },
+        {
+          "id": 5,
+          "title": "Show User Joined/Left",
+          "content": "Notify chatroom when users join or exit."
+        },
+        {
+          "id": 6,
+          "title": "Message Styling",
+          "content": "Differentiate self messages vs others."
+        },
+        {
+          "id": 7,
+          "title": "Chat History",
+          "content": "Save messages on server for later loading."
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "title": "Social Media Web App Clone",
+      "description": "Create a basic Instagram/Twitter-style social media interface.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Files",
+          "content": "Create feed.html, profile.html, social.css, social.js."
+        },
+        {
+          "id": 2,
+          "title": "User Profiles",
+          "content": "Add name, bio, profile picture, and posts."
+        },
+        {
+          "id": 3,
+          "title": "Feed System",
+          "content": "Show posts (image/text) in timeline format."
+        },
+        {
+          "id": 4,
+          "title": "Like & Comment",
+          "content": "Add buttons and JS logic for likes/comments."
+        },
+        {
+          "id": 5,
+          "title": "Followers System",
+          "content": "Follow/unfollow users using JS arrays."
+        },
+        {
+          "id": 6,
+          "title": "Notifications",
+          "content": "Show alerts for likes/comments/follows."
+        },
+        {
+          "id": 7,
+          "title": "Search Users",
+          "content": "Add search bar to find users."
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "title": "Online Course Platform",
+      "description": "Build a learning platform where users can browse, enroll, and watch courses.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Project Setup",
+          "content": "Create courses.html, player.html, style.css, courses.js."
+        },
+        {
+          "id": 2,
+          "title": "Course Catalog",
+          "content": "Show courses with thumbnails, instructor, and rating."
+        },
+        {
+          "id": 3,
+          "title": "Course Page",
+          "content": "Add lessons list and preview videos."
+        },
+        {
+          "id": 4,
+          "title": "Video Player",
+          "content": "Use HTML5 video for playing lessons."
+        },
+        {
+          "id": 5,
+          "title": "User Enrollment",
+          "content": "Allow users to enroll and track progress."
+        },
+        {
+          "id": 6,
+          "title": "Student Dashboard",
+          "content": "Show enrolled courses and progress bar."
+        },
+        {
+          "id": 7,
+          "title": "Admin Panel",
+          "content": "Add/edit/delete courses."
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "title": "Hotel Management System",
+      "description": "Create a dashboard to manage hotel rooms, bookings, and customers.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup UI",
+          "content": "Create dashboard.html, rooms.html, style.css, hotel.js."
+        },
+        {
+          "id": 2,
+          "title": "Room Categories",
+          "content": "Add Standard, Deluxe, Suite rooms with details."
+        },
+        {
+          "id": 3,
+          "title": "Booking System",
+          "content": "Form to book rooms with check-in/out dates."
+        },
+        {
+          "id": 4,
+          "title": "Customer Records",
+          "content": "Store customer name, phone, room type."
+        },
+        {
+          "id": 5,
+          "title": "Room Availability",
+          "content": "Check which rooms are booked or available."
+        },
+        {
+          "id": 6,
+          "title": "Billing",
+          "content": "Generate bill based on days stayed."
+        },
+        {
+          "id": 7,
+          "title": "Admin Access",
+          "content": "Admin can add/edit/delete room details."
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "title": "Real Estate Listing Website",
+      "description": "Build a property listing site for buying and renting houses.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Pages",
+          "content": "Create home.html, listing.html, property.html, real.css, real.js."
+        },
+        {
+          "id": 2,
+          "title": "Property Cards",
+          "content": "Show homes with images, price, and location."
+        },
+        {
+          "id": 3,
+          "title": "Filters",
+          "content": "Add filters for price, rooms, and location."
+        },
+        {
+          "id": 4,
+          "title": "Property Details Page",
+          "content": "Show full description, gallery, map embed."
+        },
+        {
+          "id": 5,
+          "title": "Contact Owner Form",
+          "content": "Allow users to message the property owner."
+        },
+        {
+          "id": 6,
+          "title": "Search System",
+          "content": "Add search bar for property names and locations."
+        },
+        {
+          "id": 7,
+          "title": "Admin Panel",
+          "content": "Admin can add or remove property listings."
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "title": "Online Library Management System",
+      "description": "Create a platform to manage books, readers, and borrowing records.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Files",
+          "content": "Create library.html, books.html, style.css, library.js."
+        },
+        {
+          "id": 2,
+          "title": "Books Catalog",
+          "content": "Add table/list of all books."
+        },
+        {
+          "id": 3,
+          "title": "Borrow/Return",
+          "content": "Add buttons to borrow and return books."
+        },
+        {
+          "id": 4,
+          "title": "Reader Accounts",
+          "content": "Create profiles for readers."
+        },
+        {
+          "id": 5,
+          "title": "Issue Records",
+          "content": "Track which user borrowed which book."
+        },
+        {
+          "id": 6,
+          "title": "Search Books",
+          "content": "Search by title, author, or genre."
+        },
+        {
+          "id": 7,
+          "title": "Admin Control",
+          "content": "Add/edit/delete books."
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "title": "Movie Streaming / Review Platform",
+      "description": "Build a platform to stream trailers and post reviews.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Files",
+          "content": "Create movies.html, watch.html, review.css, review.js."
+        },
+        {
+          "id": 2,
+          "title": "Movie List",
+          "content": "Show cards with poster, rating, year."
+        },
+        {
+          "id": 3,
+          "title": "Trailer Player",
+          "content": "Embed trailer video using HTML5 video or YouTube embed."
+        },
+        {
+          "id": 4,
+          "title": "Review System",
+          "content": "Allow users to write and read reviews."
+        },
+        {
+          "id": 5,
+          "title": "Ratings",
+          "content": "Add star rating system."
+        },
+        {
+          "id": 6,
+          "title": "Search & Filters",
+          "content": "Search by genre, year, popularity."
+        },
+        {
+          "id": 7,
+          "title": "User Profiles",
+          "content": "Save watchlist and review history."
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "title": "Job Portal Website",
+      "description": "Create a job finding portal for users to search and apply for jobs.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Structure",
+          "content": "Create jobs.html, apply.html, job.css, job.js."
+        },
+        {
+          "id": 2,
+          "title": "Job Listings",
+          "content": "Display jobs with company, salary, and location."
+        },
+        {
+          "id": 3,
+          "title": "Filters",
+          "content": "Add filters for category, experience, and location."
+        },
+        {
+          "id": 4,
+          "title": "Job Details Page",
+          "content": "Show full job description and requirements."
+        },
+        {
+          "id": 5,
+          "title": "Apply Form",
+          "content": "Create form to submit resume and details."
+        },
+        {
+          "id": 6,
+          "title": "Save Jobs",
+          "content": "Allow users to bookmark jobs."
+        },
+        {
+          "id": 7,
+          "title": "Admin Panel",
+          "content": "Admin can post or remove jobs."
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "title": "Car Rental Booking System with Admin Panel",
+      "description": "Create a car rental system with booking forms and admin controls.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Files",
+          "content": "Create cars.html, booking.html, admin.html, rental.css, rental.js."
+        },
+        {
+          "id": 2,
+          "title": "Car Listings",
+          "content": "Show car images, model, mileage, and rent per day."
+        },
+        {
+          "id": 3,
+          "title": "Booking Form",
+          "content": "Create form for pick-up date, drop date, and location."
+        },
+        {
+          "id": 4,
+          "title": "Price Calculation",
+          "content": "Calculate rent based on number of days."
+        },
+        {
+          "id": 5,
+          "title": "User Dashboard",
+          "content": "Show user's bookings and history."
+        },
+        {
+          "id": 6,
+          "title": "Admin Panel",
+          "content": "Admin can add/edit/delete car entries."
+        },
+        {
+          "id": 7,
+          "title": "Confirmation Page",
+          "content": "Show booking summary and print option."
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "title": "Movie Streaming / Review Platform",
+      "description": "Create a web platform where users can stream trailers and read/write movie reviews.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Project Setup",
+          "content": "Create folders for pages, assets, css, and js files."
+        },
+        {
+          "id": 2,
+          "title": "Homepage UI",
+          "content": "Design trending movies, categories, and search bar."
+        },
+        {
+          "id": 3,
+          "title": "Movie Details Page",
+          "content": "Add trailer embed, description, cast, and rating section."
+        },
+        {
+          "id": 4,
+          "title": "Review System",
+          "content": "Allow users to submit and view reviews using JS or backend."
+        },
+        {
+          "id": 5,
+          "title": "Search Function",
+          "content": "Implement movie search using JS filter or API."
+        },
+        {
+          "id": 6,
+          "title": "Responsive Design",
+          "content": "Make the layout mobile, tablet, and desktop friendly."
+        },
+        {
+          "id": 7,
+          "title": "Optional API",
+          "content": "Use TMDB API to fetch movie info if required."
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "title": "Job Portal Website",
+      "description": "Build a job portal where users can view, search, and apply for jobs.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Create Basic Structure",
+          "content": "Make pages for Home, Jobs, Company, and Apply Form."
+        },
+        {
+          "id": 2,
+          "title": "Job Listing Page",
+          "content": "Show job cards with title, salary, experience, and apply button."
+        },
+        {
+          "id": 3,
+          "title": "Job Filters",
+          "content": "Add filters like location, category, experience, and salary."
+        },
+        {
+          "id": 4,
+          "title": "Job Details Page",
+          "content": "Show full job description and application link."
+        },
+        {
+          "id": 5,
+          "title": "Application Form",
+          "content": "Collect name, resume, email, and experience info."
+        },
+        {
+          "id": 6,
+          "title": "Admin Panel",
+          "content": "Admin can add, edit, and delete job posts."
+        },
+        {
+          "id": 7,
+          "title": "Responsive UI",
+          "content": "Optimize job cards and filters for mobile."
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "title": "Car Rental Booking System with Admin Panel",
+      "description": "Build a website where users can book rental cars and admins can manage vehicles.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Project Files",
+          "content": "Create pages for Home, Cars, Booking, and Admin."
+        },
+        {
+          "id": 2,
+          "title": "Car Listings",
+          "content": "Display cars with images, price/day, and features."
+        },
+        {
+          "id": 3,
+          "title": "Booking Form",
+          "content": "Create form for pickup date, drop date, and customer details."
+        },
+        {
+          "id": 4,
+          "title": "Price Calculation",
+          "content": "Auto-calculate total price based on number of days."
+        },
+        {
+          "id": 5,
+          "title": "Admin Login",
+          "content": "Admin can log in and manage car details."
+        },
+        {
+          "id": 6,
+          "title": "Add/Edit/Delete Cars",
+          "content": "Admin can update car name, price, image, and availability."
+        },
+        {
+          "id": 7,
+          "title": "Responsive Layout",
+          "content": "Make car cards and forms mobile-friendly."
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "title": "Online Banking Interface (Simulation)",
+      "description": "Create a basic online banking simulation with login, balance display, and transactions.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Login System",
+          "content": "Create a simple user login page with static credentials."
+        },
+        {
+          "id": 2,
+          "title": "Dashboard UI",
+          "content": "Show balance, recent transactions, and quick actions."
+        },
+        {
+          "id": 3,
+          "title": "Deposit Function",
+          "content": "Allow users to add money using simple JS logic."
+        },
+        {
+          "id": 4,
+          "title": "Withdraw Function",
+          "content": "Deduct amount with error handling if balance is low."
+        },
+        {
+          "id": 5,
+          "title": "Transaction History",
+          "content": "Display list of deposits and withdrawals."
+        },
+        {
+          "id": 6,
+          "title": "Profile Section",
+          "content": "Show user info like name and account number."
+        },
+        {
+          "id": 7,
+          "title": "Security UI",
+          "content": "Add fake logout and session UI elements."
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "title": "Fitness Tracker with Dashboard",
+      "description": "Build a fitness tracking dashboard to log workouts, calories, and progress.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Dashboard Layout",
+          "content": "Create sections for calories, steps, workouts, and charts."
+        },
+        {
+          "id": 2,
+          "title": "Workout Log",
+          "content": "Add form to log workout type, duration, and calories burned."
+        },
+        {
+          "id": 3,
+          "title": "Progress Charts",
+          "content": "Use chart.js to show weekly or monthly progress."
+        },
+        {
+          "id": 4,
+          "title": "Daily Tracker",
+          "content": "Add cards for daily steps, water intake, and sleep hours."
+        },
+        {
+          "id": 5,
+          "title": "Edit/Delete Entries",
+          "content": "Allow users to manage their entries."
+        },
+        {
+          "id": 6,
+          "title": "Responsive UI",
+          "content": "Make dashboard accessible on phone and desktop."
+        },
+        {
+          "id": 7,
+          "title": "Profile Section",
+          "content": "Show user fitness goals and stats."
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "title": "Food Recipe Sharing Platform",
+      "description": "Create a website where users can share, search, and view recipes.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Homepage UI",
+          "content": "Show trending recipes and search bar."
+        },
+        {
+          "id": 2,
+          "title": "Recipe Submission Form",
+          "content": "Users can submit recipe name, ingredients, and steps."
+        },
+        {
+          "id": 3,
+          "title": "Recipe Listing",
+          "content": "Display all recipes with images and short description."
+        },
+        {
+          "id": 4,
+          "title": "Recipe Details",
+          "content": "Show full recipe with ingredients and step-by-step instructions."
+        },
+        {
+          "id": 5,
+          "title": "Search & Filter",
+          "content": "Filter by cuisine, cooking time, difficulty, etc."
+        },
+        {
+          "id": 6,
+          "title": "Ratings",
+          "content": "Add basic rating or like system."
+        },
+        {
+          "id": 7,
+          "title": "Responsive Design",
+          "content": "Optimize cards and details page for mobile."
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "title": "Crowdfunding Platform",
+      "description": "Create a website where users can start campaigns and donate money (simulation).",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Campaign Listing Page",
+          "content": "Show campaigns with goal amount and progress bar."
+        },
+        {
+          "id": 2,
+          "title": "Campaign Details",
+          "content": "Include story, images, and progress chart."
+        },
+        {
+          "id": 3,
+          "title": "Donate Form",
+          "content": "Allow users to donate amount (fake, JS only)."
+        },
+        {
+          "id": 4,
+          "title": "Create Campaign",
+          "content": "Form for users to start new fundraising campaigns."
+        },
+        {
+          "id": 5,
+          "title": "Admin Panel",
+          "content": "Admin can delete scam or unwanted campaigns."
+        },
+        {
+          "id": 6,
+          "title": "Progress Update",
+          "content": "Update progress bar dynamically."
+        },
+        {
+          "id": 7,
+          "title": "Responsive Layout",
+          "content": "Ensure the campaign grid works on all screens."
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "title": "E-learning Platform with Quiz & Certificates",
+      "description": "Build a mini e-learning website with lessons, quizzes, and completion certificates.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Course Catalog",
+          "content": "Show list of courses with description and enroll button."
+        },
+        {
+          "id": 2,
+          "title": "Course Page",
+          "content": "Display lessons in list format."
+        },
+        {
+          "id": 3,
+          "title": "Lesson Viewer",
+          "content": "Show lesson content with next/previous navigation."
+        },
+        {
+          "id": 4,
+          "title": "Quiz System",
+          "content": "Create MCQ quiz at the end of each course."
+        },
+        {
+          "id": 5,
+          "title": "Score Calculation",
+          "content": "Calculate score and show pass/fail message."
+        },
+        {
+          "id": 6,
+          "title": "Certificate Generator",
+          "content": "Generate simple downloadable certificate on completion."
+        },
+        {
+          "id": 7,
+          "title": "Admin Panel",
+          "content": "Admin can add/edit/delete courses."
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "title": "Virtual Classroom Website",
+      "description": "Create a virtual classroom platform for teachers and students.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Dashboard Setup",
+          "content": "Separate dashboards for teacher and student."
+        },
+        {
+          "id": 2,
+          "title": "Classroom Page",
+          "content": "Add sections for assignments, materials, and announcements."
+        },
+        {
+          "id": 3,
+          "title": "Upload Materials",
+          "content": "Teacher can upload PDF, notes, and videos."
+        },
+        {
+          "id": 4,
+          "title": "Assignment System",
+          "content": "Students can submit assignments using file upload."
+        },
+        {
+          "id": 5,
+          "title": "Marks & Feedback",
+          "content": "Teacher can grade and comment on submissions."
+        },
+        {
+          "id": 6,
+          "title": "Live Class Link",
+          "content": "Provide link for live class (e.g., Zoom/Meet)."
+        },
+        {
+          "id": 7,
+          "title": "Responsive Interface",
+          "content": "Design dashboards usable on phones."
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "title": "Event Management Dashboard",
+      "description": "Create a dashboard to manage events, attendees, and schedules.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Dashboard Layout",
+          "content": "Add sections for Events, Attendees, and Schedule."
+        },
+        {
+          "id": 2,
+          "title": "Create Event Form",
+          "content": "Allow admin to add name, date, venue, and description."
+        },
+        {
+          "id": 3,
+          "title": "Attendee List",
+          "content": "Show list of registered participants."
+        },
+        {
+          "id": 4,
+          "title": "Registration Form",
+          "content": "Users can register for events."
+        },
+        {
+          "id": 5,
+          "title": "Edit/Delete Events",
+          "content": "Admin can manage existing event data."
+        },
+        {
+          "id": 6,
+          "title": "Event Timeline",
+          "content": "Display schedule in timeline format."
+        },
+        {
+          "id": 7,
+          "title": "Responsive Design",
+          "content": "Support mobile-friendly dashboard layout."
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "title": "Online Music Player",
+      "description": "Build a simple online music player with playlist and controls.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Project Setup",
+          "content": "Create index.html, player.css, and player.js files."
+        },
+        {
+          "id": 2,
+          "title": "UI Layout",
+          "content": "Design player layout with play/pause, next, previous buttons."
+        },
+        {
+          "id": 3,
+          "title": "Add Songs",
+          "content": "Load multiple mp3 files into a playlist array."
+        },
+        {
+          "id": 4,
+          "title": "Audio Controls",
+          "content": "Use HTML audio API for play, pause, and change track."
+        },
+        {
+          "id": 5,
+          "title": "Progress Bar",
+          "content": "Add song progress bar and update based on time."
+        },
+        {
+          "id": 6,
+          "title": "Volume Control",
+          "content": "Add slider to control audio volume."
+        },
+        {
+          "id": 7,
+          "title": "Responsive Design",
+          "content": "Optimize player layout for mobile screens."
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "title": "Weather Dashboard with API",
+      "description": "Create a weather dashboard using the OpenWeatherMap API.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Setup Files",
+          "content": "Create HTML, CSS, JS, and basic layout."
+        },
+        {
+          "id": 2,
+          "title": "Search Bar",
+          "content": "Allow user to enter a city name."
+        },
+        {
+          "id": 3,
+          "title": "API Integration",
+          "content": "Fetch weather data using OpenWeatherMap API."
+        },
+        {
+          "id": 4,
+          "title": "Display Data",
+          "content": "Show temperature, humidity, wind, and weather icon."
+        },
+        {
+          "id": 5,
+          "title": "5-Day Forecast",
+          "content": "Display weather forecast cards."
+        },
+        {
+          "id": 6,
+          "title": "Error Handling",
+          "content": "Show message for invalid city name."
+        },
+        {
+          "id": 7,
+          "title": "Responsive UI",
+          "content": "Design cards to work smoothly on mobile."
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "title": "Online Quiz Competition Platform",
+      "description": "Build a quiz website with scores, leaderboard, and timer.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Quiz UI",
+          "content": "Create question display, options, and navigation buttons."
+        },
+        {
+          "id": 2,
+          "title": "Question Bank",
+          "content": "Store questions in a JS array or JSON."
+        },
+        {
+          "id": 3,
+          "title": "Timer Function",
+          "content": "Add countdown timer for each question."
+        },
+        {
+          "id": 4,
+          "title": "Score Logic",
+          "content": "Calculate score based on answers."
+        },
+        {
+          "id": 5,
+          "title": "Leaderboard",
+          "content": "Store top scores in localStorage."
+        },
+        {
+          "id": 6,
+          "title": "Result Page",
+          "content": "Show summary of performance after quiz ends."
+        },
+        {
+          "id": 7,
+          "title": "Responsive Design",
+          "content": "Make the quiz interface mobile friendly."
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "title": "Library Management System",
+      "description": "Create a system to add, track, and manage books.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Dashboard Layout",
+          "content": "Create Books, Members, and Issue/Return sections."
+        },
+        {
+          "id": 2,
+          "title": "Add Books",
+          "content": "Form to add book name, author, and ID."
+        },
+        {
+          "id": 3,
+          "title": "Book List",
+          "content": "Display all books with availability status."
+        },
+        {
+          "id": 4,
+          "title": "Issue Book",
+          "content": "Form to issue book to user."
+        },
+        {
+          "id": 5,
+          "title": "Return Book",
+          "content": "Allow user to return previously issued books."
+        },
+        {
+          "id": 6,
+          "title": "Delete & Edit",
+          "content": "Allow admin to update or remove book entries."
+        },
+        {
+          "id": 7,
+          "title": "Responsive Dashboard",
+          "content": "Ensure layout adapts well on small screens."
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "title": "AI Article Generator (No Backend)",
+      "description": "Simulate AI article generator using random text and templates.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "UI Setup",
+          "content": "Add textarea, topic input, and 'Generate' button."
+        },
+        {
+          "id": 2,
+          "title": "Text Templates",
+          "content": "Create multiple paragraph templates in JS."
+        },
+        {
+          "id": 3,
+          "title": "Random Content Logic",
+          "content": "Randomly generate paragraphs based on topic."
+        },
+        {
+          "id": 4,
+          "title": "Loading Animation",
+          "content": "Show fake loading spinner for effect."
+        },
+        {
+          "id": 5,
+          "title": "Copy Text Button",
+          "content": "Allow users to copy generated article."
+        },
+        {
+          "id": 6,
+          "title": "History Section",
+          "content": "Store generated articles using localStorage."
+        },
+        {
+          "id": 7,
+          "title": "Responsive Styling",
+          "content": "Make UI simple and mobile-friendly."
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "title": "YouTube Thumbnail Downloader",
+      "description": "Create a tool to fetch and download YouTube video thumbnails.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Input Field",
+          "content": "User enters YouTube URL."
+        },
+        {
+          "id": 2,
+          "title": "Extract Video ID",
+          "content": "Use JS to get video ID from URL."
+        },
+        {
+          "id": 3,
+          "title": "Generate Thumbnail URL",
+          "content": "Build thumbnail URL using YouTube format."
+        },
+        {
+          "id": 4,
+          "title": "Show Thumbnail",
+          "content": "Display thumbnail preview on the screen."
+        },
+        {
+          "id": 5,
+          "title": "Download Button",
+          "content": "Allow users to download thumbnail image."
+        },
+        {
+          "id": 6,
+          "title": "Error Handling",
+          "content": "Show message if URL is invalid."
+        },
+        {
+          "id": 7,
+          "title": "Responsive Design",
+          "content": "Optimize layout for mobile."
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "title": "Real-Time Chat App (Simulation)",
+      "description": "Build a chat UI that simulates messaging using localStorage.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Chat UI Setup",
+          "content": "Create message area, input box, and send button."
+        },
+        {
+          "id": 2,
+          "title": "Message Object",
+          "content": "Store messages with sender and timestamp."
+        },
+        {
+          "id": 3,
+          "title": "Send Message Logic",
+          "content": "Push new message into localStorage."
+        },
+        {
+          "id": 4,
+          "title": "Auto-Refresh",
+          "content": "Use setInterval to update chat display."
+        },
+        {
+          "id": 5,
+          "title": "User Selection",
+          "content": "Allow switching between 2 fake users."
+        },
+        {
+          "id": 6,
+          "title": "Delete Chat Option",
+          "content": "Allow clearing chat history."
+        },
+        {
+          "id": 7,
+          "title": "Mobile Friendly UI",
+          "content": "Design clean WhatsApp-like interface."
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "title": "Blog CMS with Admin Panel",
+      "description": "Create a simple blog with admin panel for managing posts.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Blog Layout",
+          "content": "Design homepage showing recent posts."
+        },
+        {
+          "id": 2,
+          "title": "Post Page",
+          "content": "Display full post with author and date."
+        },
+        {
+          "id": 3,
+          "title": "Admin Login",
+          "content": "Simple admin login using static credentials."
+        },
+        {
+          "id": 4,
+          "title": "Create Post",
+          "content": "Add form to create blog posts with title and content."
+        },
+        {
+          "id": 5,
+          "title": "Edit/Delete",
+          "content": "Admin can update or delete posts."
+        },
+        {
+          "id": 6,
+          "title": "Comments Section",
+          "content": "Add comment box for users."
+        },
+        {
+          "id": 7,
+          "title": "Responsive Design",
+          "content": "Ensure blog looks good on all screens."
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "title": "Stock Market Price Tracker",
+      "description": "Create a website to track stock prices using free API or mock data.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "UI Layout",
+          "content": "Add search bar and stock display card."
+        },
+        {
+          "id": 2,
+          "title": "API or Mock Data",
+          "content": "Use free API or prepare a static JSON."
+        },
+        {
+          "id": 3,
+          "title": "Fetch Data",
+          "content": "Get current price, high, low, volume, etc."
+        },
+        {
+          "id": 4,
+          "title": "Price History Chart",
+          "content": "Use chart.js to display price movements."
+        },
+        {
+          "id": 5,
+          "title": "Watchlist",
+          "content": "Store favourite stocks using localStorage."
+        },
+        {
+          "id": 6,
+          "title": "Refresh Button",
+          "content": "Update stock data manually."
+        },
+        {
+          "id": 7,
+          "title": "Responsive Design",
+          "content": "Make dashboard work on mobile."
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "title": "Tour & Travel Booking Website",
+      "description": "Build a travel booking site with destinations, packages, and booking form.",
+      "steps": [
+        {
+          "id": 1,
+          "title": "Homepage Section",
+          "content": "Add hero banner and featured destinations."
+        },
+        {
+          "id": 2,
+          "title": "Package Listing",
+          "content": "Show tour packages with price and duration."
+        },
+        {
+          "id": 3,
+          "title": "Package Details",
+          "content": "Include full details, itinerary, and images."
+        },
+        {
+          "id": 4,
+          "title": "Booking Form",
+          "content": "Collect user details, date, and number of persons."
+        },
+        {
+          "id": 5,
+          "title": "Admin Panel",
+          "content": "Admin can add, edit, delete travel packages."
+        },
+        {
+          "id": 6,
+          "title": "Search & Filters",
+          "content": "Filter packages by location, price, or duration."
+        },
+        {
+          "id": 7,
+          "title": "Responsive Layout",
+          "content": "Make travel cards and UI mobile-friendly."
+        }
+      ]
+    },
+    {
+  "id": 102,
+  "title": "Roadmap Builder Web App",
+  "description": "Create a web application where users can view learning roadmaps and admins can create/manage them.",
+  "steps": [
+    { "id": 1, "title": "Setup Project", "content": "Create folder 'roadmap-builder' with app.js, package.json, views/, public/css/, public/js/." },
+    { "id": 2, "title": "Install Dependencies", "content": "Install Node.js, Express, EJS, body-parser, and fs modules using npm." },
+    { "id": 3, "title": "Create Basic Server", "content": "Setup Express server in app.js and configure EJS as the template engine." },
+    { "id": 4, "title": "Homepage Layout", "content": "Create index.ejs with two blocks: User Login and Admin Login." },
+    { "id": 5, "title": "User Login System", "content": "Create login page where user enters credentials and sees available roadmaps." },
+    { "id": 6, "title": "Admin Login System", "content": "Create admin login where admin can create, edit, or delete roadmaps and steps." },
+    { "id": 7, "title": "Roadmap Management", "content": "In admin dashboard, allow adding new roadmap, adding multiple steps with title and instructions, edit/delete options." },
+    { "id": 8, "title": "Display Roadmaps for Users", "content": "Show all roadmaps and steps added by admin with 'Open' button to view steps." },
+    { "id": 9, "title": "Save Data to JSON", "content": "Store all roadmaps and steps in data/roadmaps.json and update on create/edit/delete." },
+    { "id": 10, "title": "UI Styling & Animations", "content": "Use clean color theme, responsive design, and animations for steps opening/closing." },
+    { "id": 11, "title": "Testing & Debugging", "content": "Test user and admin login, roadmap creation, editing, deletion, and step visibility." },
+    { "id": 12, "title": "Deployment (Optional)", "content": "Deploy app locally or on online platform like Render, Vercel, or Railway." }
+  ]
+}
+  ]
+}

@@ -1,0 +1,32 @@
+<%- include('partials/header', { title: roadmap.title }) %>
+
+<div class="my-4">
+  <h3><%= roadmap.title %></h3>
+  <p class="muted"><%= roadmap.description %></p>
+
+  <h5 class="mt-3">Steps</h5>
+  <div class="accordion" id="stepsAccordion">
+    <% if (roadmap.steps && roadmap.steps.length) { %>
+      <% roadmap.steps.forEach((s, idx) => { %>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="heading<%= idx %>">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse<%= idx %>" aria-expanded="false" aria-controls="collapse<%= idx %>">
+              <%= (s.order || (idx+1)) + '. ' + s.title %>
+            </button>
+          </h2>
+          <div id="collapse<%= idx %>" class="accordion-collapse collapse" aria-labelledby="heading<%= idx %>" data-bs-parent="#stepsAccordion">
+            <div class="accordion-body">
+              <p><%= s.content %></p>
+            </div>
+          </div>
+        </div>
+      <% }) %>
+    <% } else { %>
+      <div class="card p-3">No steps yet for this roadmap.</div>
+    <% } %>
+  </div>
+
+  <a href="/roadmaps" class="btn btn-secondary mt-3">Back</a>
+</div>
+
+<%- include('partials/footer') %>

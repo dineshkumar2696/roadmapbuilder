@@ -1,0 +1,13 @@
+<%- include("partials/header") %>
+
+<div class="container mt-5">
+    <h2>Confirm Delete</h2>
+    <p>Are you sure you want to delete the roadmap: <strong><%= roadmap.title %></strong>?</p>
+
+    <form action="/admin/roadmap/<%= roadmap.id %>/delete" method="POST">
+        <button type="submit" class="btn btn-danger">YES, DELETE</button>
+        <a href="/admin/dashboard" class="btn btn-secondary">Cancel</a>
+    </form>
+</div>
+
+<%- include("partials/footer") %>

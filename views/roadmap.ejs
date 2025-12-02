@@ -1,0 +1,21 @@
+<%- include('partials/header', { title: 'Roadmaps' }) %>
+
+<div class="my-4">
+  <h2>Available Roadmaps</h2>
+  <ul class="list-group">
+    <% if (!roadmaps || roadmaps.length === 0) { %>
+      <li class="list-group-item">No roadmaps available yet.</li>
+    <% } %>
+    <% roadmaps.forEach(r => { %>
+      <li class="list-group-item d-flex justify-content-between align-items-center">
+        <div>
+          <strong><%= r.title %></strong>
+          <div class="muted small"><%= r.description %></div>
+        </div>
+        <a href="/roadmap/<%= r.id %>" class="btn btn-primary btn-sm">Open</a>
+      </li>
+    <% }) %>
+  </ul>
+</div>
+
+<%- include('partials/footer') %>
